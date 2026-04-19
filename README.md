@@ -16,7 +16,9 @@ This repo is an actively updated list of papers, projects, datasets, and resourc
 
 ## 📑 List of Contents
 - [🤔 What is This Survey About?](#-what-is-this-survey-about)
-- [🔎 General Pipeline](#-general-pipeline)
+- [📝 Abstract](#-Abstract)
+- [🌿 Taxonomy of Recent Advances and Enhancements](#-Taxonomy-of-Recent-Advances-and-Enhancements)
+- [⚙ Taxonomy of Application Domains](#-Taxonomy-of-application-domains)
 - [📄 Papers](#-papers)
   - [🧠 Knowledge Graph Characteristics in the Medical Domain](#-knowledge-graph-characteristics-in-the-medical-domain)
     - [🗂 Source of the Medical KG](#-source-of-the-medical-kg)
@@ -56,19 +58,25 @@ This repo is an actively updated list of papers, projects, datasets, and resourc
 **MedKG-RAG** integrates structured **🕸️ knowledge graphs (KGs)** with **🔍 Retrieval-Augmented Generation (RAG)** pipelines to ground **🤖 large language models (LLMs)** in external medical knowledge. This approach mitigates **⛅ hallucination**, enables **🔄 multi-hop reasoning** over interconnected medical concepts, and improves **👁️interpretability** and semantic controllability — capabilities that are critical in high-stakes **🩺 clinical domains**. 
 <img width="1300" height="580" alt="image" src="https://github.com/user-attachments/assets/7a1104a4-d62c-4303-a63b-5c3c068d4ee7" />
 
+## 📝 Abstract
+Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grounding large language models (LLMs) in external knowledge to mitigate hal-
+lucination and improve the traceability of generated outputs. More recently, the integration of knowledge graphs (KGs) into RAG pipelines has been proposed to
+enable structured retrieval, multi-hop reasoning, and improved semantic controllability over interconnected concepts. These capabilities are particularly valuable in
+high-stakes domains such as healthcare and medicine, where interpretability and semantic consistency are essential. Despite rapid methodological advances, the
+existing literature lacks a principled, hierarchical synthesis of the systemic limitations that constrain the reliability, scalability, and deployability of KG-augmented
+RAG systems. In this paper, we conduct a survey of KG-based RAG applications in healthcare and medicine
 
 ## 🌿 Taxonomy of Recent Advances and Enhancements
-![Multimodal_Retrieval_Augmented_Generation__A_Survey___acl_final_organized](https://github.com/user-attachments/assets/bf984875-d008-4b42-abcb-35781fe27278)
+<img width="628" height="499" alt="image" src="https://github.com/user-attachments/assets/dc8f418a-8aac-4fab-936b-95bb894138f2" />
+
 
 ## ⚙ Taxonomy of Application Domains
-![applications](https://github.com/user-attachments/assets/da3dbd6e-b647-487a-ab00-d01f8ac6cc91)
+<img width="830" height="317" alt="image" src="https://github.com/user-attachments/assets/f5bae4ca-b158-458b-9722-55b37f5a22ee" />
 
 
 
-## 📝 Abstract
-Large Language Models (LLMs) suffer from hallucinations and outdated knowledge due to their reliance on static training data. Retrieval-Augmented Generation (RAG) mitigates these issues by integrating external dynamic information for improved factual grounding. With advances in multimodal learning, Multimodal RAG extends this approach by incorporating multiple modalities such as text, images, audio, and video to enhance the generated outputs. However, cross-modal alignment and reasoning introduce unique challenges beyond those in unimodal RAG. 
 
-This survey offers a structured and comprehensive analysis of Multimodal RAG systems, covering datasets, benchmarks, metrics, evaluation, methodologies, and innovations in retrieval, fusion, augmentation, and generation. We precisely review training strategies, robustness enhancements, loss functions, and agent-based approaches, while also exploring the diverse Multimodal RAG scenarios. In addition, we outline open challenges and future directions to guide research in this evolving field. This survey lays the foundation for developing more capable and reliable AI systems that effectively leverage multimodal dynamic external knowledge bases.
+
 
 ## 📊 Overview of Popular Datasets
 
