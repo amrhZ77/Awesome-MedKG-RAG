@@ -19,7 +19,11 @@ This repo is an actively updated list of papers, projects, datasets, and resourc
 - [📝 Abstract](#-Abstract)
 - [🌿 Taxonomy of Recent Advances and Enhancements](#-Taxonomy-of-Recent-Advances-and-Enhancements)
 - [⚙ Taxonomy of Application Domains](#-Taxonomy-of-application-domains)
-- [📄 Papers](#-papers)
+- [**Latest Papers**](#latest-papers)
+  - [Year 2026](#year-2026)
+  - [Year 2025](#year-2025)
+  - [Year 2024](#year-2024)
+- [**Papers by Category**](#papers-by-category)
   - [🧠 Knowledge Graph Characteristics in the Medical Domain](#-knowledge-graph-characteristics-in-the-medical-domain)
     - [🗂 Source of the Medical KG](#-source-of-the-medical-kg)
       - [📚 Existing Medical Ontologies](#-existing-medical-ontologies)
@@ -58,6 +62,8 @@ This repo is an actively updated list of papers, projects, datasets, and resourc
 **MedKG-RAG** integrates structured **🕸️ knowledge graphs (KGs)** with **🔍 Retrieval-Augmented Generation (RAG)** pipelines to ground **🤖 large language models (LLMs)** in external medical knowledge. This approach mitigates **⛅ hallucination**, enables **🔄 multi-hop reasoning** over interconnected medical concepts, and improves **👁️interpretability** and semantic controllability — capabilities that are critical in high-stakes **🩺 clinical domains**. 
 <img width="1300" height="580" alt="image" src="https://github.com/user-attachments/assets/7a1104a4-d62c-4303-a63b-5c3c068d4ee7" />
 
+---
+
 ## 📝 Abstract
 Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grounding large language models (LLMs) in external knowledge to mitigate hal-
 lucination and improve the traceability of generated outputs. More recently, the integration of knowledge graphs (KGs) into RAG pipelines has been proposed to
@@ -66,15 +72,27 @@ high-stakes domains such as healthcare and medicine, where interpretability and 
 existing literature lacks a principled, hierarchical synthesis of the systemic limitations that constrain the reliability, scalability, and deployability of KG-augmented
 RAG systems. In this paper, we conduct a survey of KG-based RAG applications in healthcare and medicine
 
+---
+
 ## 🌿 Taxonomy of Recent Advances and Enhancements
 <img width="628" height="499" alt="image" src="https://github.com/user-attachments/assets/dc8f418a-8aac-4fab-936b-95bb894138f2" />
 
+---
 
 ## ⚙ Taxonomy of Application Domains
 <img width="830" height="317" alt="image" src="https://github.com/user-attachments/assets/f5bae4ca-b158-458b-9722-55b37f5a22ee" />
 
+---
 
+## Latest Papers
 
+## Year 2026 
+
+1. ![](https://img.shields.io/badge/date-2026.03-red) [Scientific Reports 2026] **RAG-based architectures for drug side effect retrieval using compact LLMs** [[paper]](https://www.nature.com/articles/s41598-026-41495-2) [[Github]](https://github.com/apicurius/RAG-based-Architectures-for-Drug-Side-Effect-Retrieval-using-compact-LLMs)
+1. ![](https://img.shields.io/badge/date-2026.03-red) [arxiv 2026] **From Evidence-Based Medicine to Knowledge Graph: Retrieval-Augmented Generation for Sports Rehabilitation and a Domain Benchmark** [[paper]](https://arxiv.org/abs/2601.00216)
+1. ![](https://img.shields.io/badge/date-2026.02-red) [Information MDPI 2026] **Co-MedGraphRAG: A Collaborative Large–Small Model Medical Question-Answering Framework Enhanced by Knowledge Graph Reasoning** [[paper]](https://www.mdpi.com/2078-2489/17/3/247)
+1. ![](https://img.shields.io/badge/date-2026.01-red) [arxiv 2026] **Clinical Knowledge Graph Construction and Evaluation with Multi-LLMs via Retrieval-Augmented Generation** [[paper]](https://arxiv.org/abs/2601.01844)
+1. ![](https://img.shields.io/badge/date-2026.01-red) [arxiv 2026] **Domain-Specific Knowledge Graphs in RAG-Enhanced Healthcare LLMs** [[paper]](https://arxiv.org/abs/2601.15429)
 
 
 
