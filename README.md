@@ -94,8 +94,11 @@ RAG systems. In this paper, we conduct a survey of KG-based RAG applications in 
 4. ![](https://img.shields.io/badge/date-2026.01-red) [arxiv 2026] **Clinical Knowledge Graph Construction and Evaluation with Multi-LLMs via Retrieval-Augmented Generation** [[paper]](https://arxiv.org/abs/2601.01844)
 5. ![](https://img.shields.io/badge/date-2026.01-red) [arxiv 2026] **Domain-Specific Knowledge Graphs in RAG-Enhanced Healthcare LLMs** [[paper]](https://arxiv.org/abs/2601.15429)
 6. ![](https://img.shields.io/badge/date-2026.03-red) [arXiv, 2026] **Linking Knowledge to Care: Knowledge Graph-Augmented Medical Follow-Up Question Generation (KG-Followup)** [[paper]](https://arxiv.org/abs/2603.01252)
-7. ![](https://img.shields.io/badge/date-2026.01-red)[PReMI 2025 (Published 2026)] **MED-KG-LLM: A Modular Pipeline for Knowledge Graph–Augmented Medical Question Answering on Clinical Data**【60†L25-L30】 [[paper]](https://link.springer.com/chapter/10.1007/978-3-032-18480-1_44)
-8. 
+7. ![](https://img.shields.io/badge/date-2026.01-red) [PReMI 2025 (Published 2026)] **MED-KG-LLM: A Modular Pipeline for Knowledge Graph–Augmented Medical Question Answering on Clinical Data** [[paper]](https://link.springer.com/chapter/10.1007/978-3-032-18480-1_44)
+8. ![](https://img.shields.io/badge/date-2026.01-red) [JMIR 2026] **GraphRAG-Enabled Local Large Language Model for Gestational Diabetes Mellitus: Development of a Proof-of-Concept** [[Paper]](https://diabetes.jmir.org/2026/1/e76454)
+9.  ![](https://img.shields.io/badge/date-2026.01-red) [medRxiv 2026] **Scaling Biomedical Knowledge Graph Retrieval for Interpretable Reasoning: Applications to Clinical Diagnosis Prediction** [[Paper]](https://www.medrxiv.org/content/10.64898/2026.01.12.26343957.full)
+10.  
+
 
 ## **Year 2025**
 1. ![](https://img.shields.io/badge/date-2025.12-red) [ACL 2025] **Medical Graph RAG: Towards Safe Medical Large Language Model via Graph Retrieval-Augmented Generation** [[paper]](https://aclanthology.org/2025.acl-long.1381/) [[Github]](https://github.com/ImprintLab/Medical-Graph-RAG)
