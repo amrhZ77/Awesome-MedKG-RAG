@@ -140,17 +140,17 @@ RAG systems. In this paper, we conduct a survey of KG-based RAG applications in 
 
 21. ![](https://img.shields.io/badge/date-2025.02-red)[arXiv 2025] **Agentic Medical Knowledge Graphs Enhance Medical Question Answering** [[paper]](https://arxiv.org/abs/2502.13010)
 
-21. ![](https://img.shields.io/badge/date-2025.01-red)[Artificial Intelligence in Medicine 2025] **Graph retrieval augmented large language models for rare genetic disease diagnosis** [[paper]](https://www.nature.com/articles/s41746-025-01955-x)
+22. ![](https://img.shields.io/badge/date-2025.01-red)[Artificial Intelligence in Medicine 2025] **Graph retrieval augmented large language models for rare genetic disease diagnosis** [[paper]](https://www.nature.com/articles/s41746-025-01955-x)
 
-22. ![](https://img.shields.io/badge/date-2025.-red)[ICML 2025 Workshop] **OrthoGraphRAG: Enhancing Clinical Decision Making with Multi-Level Knowledge Graphs** [[paper]](https://icml.cc/virtual/2025/51234)
+23. ![](https://img.shields.io/badge/date-2025.-red)[ICML 2025 Workshop] **OrthoGraphRAG: Enhancing Clinical Decision Making with Multi-Level Knowledge Graphs** [[paper]](https://icml.cc/virtual/2025/51234)
 
-23. ![](https://img.shields.io/badge/date-2025.-red)[ICLR 2025] **KARE: Reasoning-Enhanced Healthcare Predictions with Knowledge Graph Community Retrieval** [[paper]](https://iclr.cc/virtual/2025/poster/30752) [[Project]](https://github.com/pat-jj/KARE)
+24. ![](https://img.shields.io/badge/date-2025.-red)[ICLR 2025] **KARE: Reasoning-Enhanced Healthcare Predictions with Knowledge Graph Community Retrieval** [[paper]](https://iclr.cc/virtual/2025/poster/30752) [[Project]](https://github.com/pat-jj/KARE)
 
-24. ![](https://img.shields.io/badge/date-2025.-red)[Artificial Intelligence in Medicine / Computers in Biology and Medicine 2025] **MedSumGraph: enhancing GraphRAG for medical QA with summarization and optimized prompts** [[paper]](https://www.sciencedirect.com/science/article/pii/S0933365725002465)
+25. ![](https://img.shields.io/badge/date-2025.-red)[Artificial Intelligence in Medicine / Computers in Biology and Medicine 2025] **MedSumGraph: enhancing GraphRAG for medical QA with summarization and optimized prompts** [[paper]](https://www.sciencedirect.com/science/article/pii/S0933365725002465)
 
-25. ![](https://img.shields.io/badge/date-2025.-red)[Neurocomputing 2025] **MKGF: A multi-modal knowledge graph based RAG framework to enhance LVLMs for Medical visual question answering** [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S092523122500671X)
+26. ![](https://img.shields.io/badge/date-2025.-red)[Neurocomputing 2025] **MKGF: A multi-modal knowledge graph based RAG framework to enhance LVLMs for Medical visual question answering** [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S092523122500671X)
 
-26. ![](https://img.shields.io/badge/date-2025.-red)[Health Information Science and Systems 2025] **Structured reflective reasoning for precise medical knowledge graph retrieval augmented generation (SRR-RAG)** [[paper]](https://doi.org/10.1007/s13755-025-00390-2)
+27. ![](https://img.shields.io/badge/date-2025.-red)[Health Information Science and Systems 2025] **Structured reflective reasoning for precise medical knowledge graph retrieval augmented generation (SRR-RAG)** [[paper]](https://doi.org/10.1007/s13755-025-00390-2)
 
 ---
 
