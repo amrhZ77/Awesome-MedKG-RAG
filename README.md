@@ -96,8 +96,10 @@ RAG systems. In this paper, we conduct a survey of KG-based RAG applications in 
 6. ![](https://img.shields.io/badge/date-2026.03-red) [arXiv, 2026] **Linking Knowledge to Care: Knowledge Graph-Augmented Medical Follow-Up Question Generation (KG-Followup)** [[paper]](https://arxiv.org/abs/2603.01252)
 7. ![](https://img.shields.io/badge/date-2026.01-red) [PReMI 2025 (Published 2026)] **MED-KG-LLM: A Modular Pipeline for Knowledge Graph–Augmented Medical Question Answering on Clinical Data** [[paper]](https://link.springer.com/chapter/10.1007/978-3-032-18480-1_44)
 8. ![](https://img.shields.io/badge/date-2026.01-red) [JMIR 2026] **GraphRAG-Enabled Local Large Language Model for Gestational Diabetes Mellitus: Development of a Proof-of-Concept** [[Paper]](https://diabetes.jmir.org/2026/1/e76454)
-9.  ![](https://img.shields.io/badge/date-2026.01-red) [medRxiv 2026] **Scaling Biomedical Knowledge Graph Retrieval for Interpretable Reasoning: Applications to Clinical Diagnosis Prediction** [[Paper]](https://www.medrxiv.org/content/10.64898/2026.01.12.26343957.full)
-10.  
+9. ![](https://img.shields.io/badge/date-2026.01-red) [medRxiv 2026] **Scaling Biomedical Knowledge Graph Retrieval for Interpretable Reasoning: Applications to Clinical Diagnosis Prediction** [[Paper]](https://www.medrxiv.org/content/10.64898/2026.01.12.26343957.full)
+10. ![](https://img.shields.io/badge/date-2026.03-red) [PeerJ Computer Science 2026] **KGLMQA: Enhancing Medical Visual Question Answering with Knowledge Graphs and LLMs** [[Paper]](https://peerj.com/articles/cs-3679/)
+11. ![](https://img.shields.io/badge/date-2026.01-red)  [Frontiers in Public Health 2026] **Application of Knowledge Graphs in Rare Disease Research** [[Paper]](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1757612/full)
+12. ![](https://img.shields.io/badge/date-2026.01-red) [ICLR 2026] **Enhancing Medical KG Retrieval Based on Semantic Consistency and Information Bottleneck** [[Paper]](https://openreview.net/forum?id=0XP33CRtQF)
 
 
 ## **Year 2025**
