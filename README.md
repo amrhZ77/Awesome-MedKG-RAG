@@ -166,20 +166,27 @@ RAG systems. In this paper, we conduct a survey of KG-based RAG applications in 
 
 
 ### 📚 Existing Medical Ontologies
-| **Name**         | **Statistics and Description**                                                                 | **Modalities** | **Link**                                                                                             |
-|------------------|-------------------------------------------------------------------------------------------------|----------------|-----------------------------------------------------------------------------------------------------|
-| MAVIS      | 157K visual QA instances, where each answer is annotated with fact-level citations referring to multimodal documents                                | Image, Text    | [MAVIS](https://arxiv.org/pdf/2511.12142)                                 |
-| M4-RAG      | 80,000 culturally diverse image-question pairs for evaluating retrieval-augmented VQA across languages and modalities                                 | Image, Text    | [M4-RAG](https://arxiv.org/abs/2512.05959)                                 |
-| LAION-400M      | 200M image–text pairs; used for pre-training multimodal models.                                 | Image, Text    | [LAION-400M](https://laion.ai/projects/laion-400-mil-open-dataset/)                                 |
-| Conceptual-Captions (CC) | 15M image–caption pairs; multilingual English–German image descriptions.                       | Image, Text    | [Conceptual Captions](https://github.com/google-research-datasets/conceptual-captions)             |
-| CIRR            | 36,554 triplets from 21,552 images; focuses on natural image relationships.                    | Image, Text    | [CIRR](https://github.com/Cuberick-Orion/CIRR)                                                      |
-| MS-COCO         | 330K images with captions; used for caption-to-image and image-to-caption generation.          | Image, Text    | [MS-COCO](https://cocodataset.org/)                                                                 |
-| Flickr30K       | 31K images annotated with five English captions per image.                                     | Image, Text    | [Flickr30K](https://shannon.cs.illinois.edu/DenotationGraph/)                                      |
-| Multi30K        | 30K German captions from native speakers and human-translated captions.                        | Image, Text    | [Multi30K](https://github.com/multi30k/dataset)                                                    |
-| NoCaps          | For zero-shot image captioning evaluation; 15K images.                                         | Image, Text    | [NoCaps](https://nocaps.org/)                                                                       |
-| Laion-5B        | 5B image–text pairs used as external memory for retrieval.                                     | Image, Text    | [LAION-5B](https://laion.ai/blog/laion-5b/)                                                        |
-| COCO-CN         | 20,341 images for cross-lingual tagging and captioning with Chinese sentences.                 | Image, Text    | [COCO-CN](https://github.com/li-xirong/coco-cn)                                                    |
-| CIRCO           | 1,020 queries with an average of 4.53 ground truths per query; for composed image retrieval.   | Image, Text    | [CIRCO](https://github.com/miccunifi/CIRCO)                                                        |
+| **Name** | **Statistics and Description** | **Data Source Type** | **Link** |
+|---|---|---|---|
+| UMLS + QuickUMLS | Maps text to standard UMLS concepts with semantic typing | Biomedical Ontology | [[Link 1](https://doi.org/10.1093/nar/gkh061), [Link 2](http://medir2016.imag.fr/data/MEDIR_2016_paper_16.pdf)]|
+| UMLS API + GPT | Few-shot learning in clinical IE tasks | Biomedical Ontology | [[Link 1](https://aclanthology.org/2024.bionlp-1.24/), [Link 2](https://arxiv.org/abs/2511.12817)] |
+| UMLS + DrugBank | Offline KG for efficient entity lookups | Biomedical + Drug Databases | [[Link 1](https://doi.org/10.1093/nar/gkj067), [Link 2](https://aclanthology.org/2025.acl-long.742/)] |
+| UMLS + MeSH Hierarchy | Supports semantic augmentation in QA | Ontology (MeSH) | [[Link 1](https://arxiv.org/abs/2402.10527), [Link 2](https://doi.org/10.20517/ais.2025.44)] |
+| UMLS for Japanese QA | Enables translation-based KG access | Multilingual Biomedical | [[Link 1](https://arxiv.org/abs/2504.10982), [Link 2](https://doi.org/10.3233/978-1-60750-949-3-406)] |
+| SNOMED CT | Refined with clinical annotations from a hospital | Clinical Terminology | [[Link 1](https://arxiv.org/abs/2501.06465), [Link 2](https://www.semanticscholar.org/paper/04de28c5866b2f6984d8b1ba582d01d866756151), [Link 3](https://pubmed.ncbi.nlm.nih.gov/17095826/)] |
+| UMLS CUIs + SNOMED CT | Designed for diagnosis prediction with concept linking | Clinical Terminology | [[Link 1](https://arxiv.org/abs/2510.16899), [Link 2](http://dx.doi.org/10.2196/58670), [Link 3](https://doi.org/10.1016/j.csbj.2024.10.017)] |
+| Freebase / FB15k-237 | Supports multi-hop reasoning in QA | General Knowledge Base | [[Link 1](https://dl.acm.org/doi/10.1145/1376616.1376746), [Link 2](https://arxiv.org/abs/2404.10384), [Link 3](https://doi.org/10.1109/BIBM62325.2024.10822341)] |
+| PrimeKG | Disease-centric, high-quality integrated KG | 20 Biomedical Databases | [[Link 1](https://doi.org/10.1101/2022.05.01.489928), [Link 2](https://arxiv.org/abs/2402.07016), [Link 3](https://arxiv.org/abs/2410.04660), [Link 4](https://arxiv.org/abs/2409.04181), [Link 5](https://www.mdpi.com/2079-9292/14/1/154)] |
+| CMeKG, CPubMed-KG, Disease-KG | Open KGs for Chinese medical QA and IE | Chinese Medical KGs | [[Link 1], [Link 2](https://aclanthology.org/2025.acl-long.558/), [Link 3](https://aclanthology.org/2025.acl-long.580/)] |
+| HPO (Human Phenotype Ontology) | Standardized phenotype vocabulary; used in rare disease | Biomedical Databases | [[Link 1](https://doi.org/10.1016/j.ajhg.2008.09.017), [Link 2](https://doi.org/10.1038/s41746-025-01955-x), [Link 3](https://arxiv.org/abs/2504.19667)] |
+| CKG (Clinical Knowledge Graph) | Graph supports drug repurposing and discovery | Biomedical Databases | [[Link 1](https://www.semanticscholar.org/paper/2a95812e6e564769cf1352ee1bc1bb9d2b9419b9)] |
+| SPOKE | 160M edges; broad biomedical scope | Multi-domain Property Graph | [[Link 1](https://doi.org/10.1093/bioinformatics/btad080)] |
+| Wikidata | Used for schema alignment tasks | General/Open KG | [[Link 1](https://doi.org/10.1016/j.jbi.2019.103292)] |
+| Hetionet | Drug-disease modeling; heterogeneous types | Biomedical Relationships | [[Link 1](https://doi.org/10.7554/elife.26726), [Link 2](https://arxiv.org/abs/2407.14030), [Link 3](https://arxiv.org/abs/2404.07103)] |
+| DrMo | Focused on dental restorative material ontology | Dental Ontology | [[Link 1](https://doi.org/10.1177/15705838241296446), [Link 2](https://doi.org/10.3233/faia231135), [Link 3](https://doi.org/10.1186/s13326-020-00222-0), [Link 4](https://doi.org/10.1045/december2000-weibel), [Link 5](https://www.semanticscholar.org/paper/e5d477e668240a857db6da024288618c267baef0)] |
+| DrugCentral + CTD + UMLS | Used to benchmark biomedical RAG pipelines | Drug Disease Data | [[Link 1](https://doi.org/10.1093/nar/gkh061), [Link 2](https://doi.org/10.1093/nar/gkw993)] |
+| ICD-9/10-CM RDF Ontology | Government-sourced ICD ontology via RDF | Government Standards | [[Link 1](https://arxiv.org/abs/2502.18992)] |
+| Mondo Disease Ontology | Harmonizes 25,000+ disease entities | Unified Disease Ontology | [[Link 1](https://doi.org/10.1093/genetics/iyaf215), [Link 2](https://doi.org/10.1093/nar/gki033), [Link 3](https://pubmed.ncbi.nlm.nih.gov/18389888/), [Link 4](https://pubmed.ncbi.nlm.nih.gov/17095826/)] |
 
 ---
 
