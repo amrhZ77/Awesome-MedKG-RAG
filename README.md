@@ -228,14 +228,30 @@ RAG systems. In this paper, we conduct a survey of KG-based RAG applications in 
 | CTKGR (Pneumonia TKG) | Temporal KG with GCN+RNN+attention for in-hospital event prediction | Longitudinal Pneumonia EHRs | [[Link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5395811)] |
 
 ---
-### 🔀 Hybrid KGs
-| **Name**         | **Statistics and Description**                                                                                  | **Modalities**   | **Link**                                                                                             |
-|------------------|------------------------------------------------------------------------------------------------------------------|------------------|-----------------------------------------------------------------------------------------------------|
-| MIMIC-CXR       | 125,417 labeled chest X-rays with reports; widely used for medical imaging research.                            | Image, Text      | [MIMIC-CXR](https://physionet.org/content/mimic-cxr/2.0.0/)                                         |
-| CheXpert        | 224,316 chest radiographs of 65,240 patients; focused on medical analysis.                                      | Image, Text      | [CheXpert](https://stanfordmlgroup.github.io/competitions/chexpert/)                               |
-| MIMIC-III       | Health-related data from over 40K patients; includes clinical notes and structured data.                        | Text             | [MIMIC-III](https://mimic.physionet.org/)                                                           |
-| IU-Xray         | 7,470 pairs of chest X-rays and corresponding diagnostic reports.                                               | Image, Text      | [IU-Xray](https://www.kaggle.com/datasets/raddar/chest-xrays-indiana-university)                   |
-| PubLayNet       | 100,000 training samples and 2,160 test samples built from PubLayNet for document layout analysis.              | Image, Text      | [PubLayNet](https://github.com/ibm-aur-nlp/PubLayNet)                                               |
+### 🌐 Hybrid Knowledge Graphs Integrating Multiple Data Sources
+
+| **Example KG / System** | **Remarks** | **Data Source Type** | **Link** |
+| :--- | :--- | :--- | :--- |
+| Composite KG (PrimeKG + Others) | Combines human-curated, machine-generated, and public KGs | Mixed Ontologies + LLM Triplets | [[Link](https://www.semanticscholar.org/paper/5cc58bcfb9bf39d4114eab88fca36eb0ce36afd9)] |
+| Symbolic AI KG | Clinician-validated symbolic structure with textbook integration | ICD, ATC, DRG + Textbooks | [[Link](https://doi.org/10.1109/ICOSST64562.2024.10871140)] |
+| ESCARGOT / KRAGEN (AlzKB) | Alzheimer’s KG deployed with hybrid vector-graph retrieval | Ontologies + Graph Databases | [[Link](https://doi.org/10.1093/bioinformatics/btae353)] |
+| UMLS + Genomic Clinical Data | Sensitive data augmentation integrated with UMLS for hybrid reasoning | Ontology + Clinical/Genomic Data | [[Link](https://www.semanticscholar.org/paper/c45b96cea05cf9d760e2e48c8c6441c85aa7dec6)] |
+| MedOmniKB | Multigenre, multistructured medical knowledge base | Books + Guidelines + Research + Wiki + Graphs | [[Link](https://aclanthology.org/2025.acl-long.742/)] |
+| ChatASD | Autism-specific graph with clinical expert validation | Literature + Clinical Guidelines | [[Link](https://doi.org/10.18653/v1/2024.knowllm-1.6)] |
+| HeCiX | Drug–disease exploration via linked biomedical sources | Hetionet + ClinicalTrials.gov | [[Link](https://arxiv.org/abs/2407.14030)] |
+| Path-RAG | Graph-guided visual diagnostic reasoning in pathology | Visual Pathology Reports + Graphs | [[Link](https://doi.org/10.18653/v1/2024.findings-acl.765)] |
+| RepoGraph | Integrates structured and semi-structured sources in a two-layer hybrid | Textbooks + Ontology Layers (UMLS) | [[Link](https://aclanthology.org/2025.acl-long.742/)] |
+| DiseaseKG + Wikipedia + Textbooks | Supports document grounded QA | Structured KG + Open Web Sources | [[Link](https://doi.org/10.18653/v1/2024.knowllm-1.6)] |
+| Public Datasets + Chinese Open KGs | Localized hybrid KG construction | Mixed Public + Chinese Medical KGs | [[Link](https://doi.org/10.1007/s10115-025-02399-1)] |
+| AMG-RAG | LLM-agent-driven dynamic KG construction | PubMed Passages + Textbooks (Dynamic) | [[Link](https://arxiv.org/abs/2502.13010)] |
+| Diabetes Hybrid KG | Integrates reliable online sources with peer-reviewed literature | Trusted Websites + Scientific Literature | [[Link](https://doi.org/10.1109/ICOSST64562.2024.10871140)] |
+| TCM Multi-layer KG | Combines multi-layer knowledge from traditional Chinese medicine resources | Web Sources + Authoritative Texts | [[Link](https://arxiv.org/abs/2502.09156)] |
+| MedRAG Hierarchical Diagnostic KG | Combines KG-elicited reasoning with literature sources | EHRs + Literature + ICD Hierarchy | [[Link](https://arxiv.org/abs/2502.04413)] |
+| MedGraphRAG | Hierarchical Triple Graph for evidence-based medical generation | User Documents + Literature + Vocabularies | [[Link](https://doi.org/10.18653/v1/2025.acl-long.1381)] |
+| Co-MedGraphRAG | Collaborative large–small model inference enhanced by KG reasoning | Heterogeneous Sources + Collaborative Models | [[Link](https://doi.org/10.3390/info17030247)] |
+| KARE | Community retrieval and LLM reasoning | EHR + Biomedical Databases + Literature | [[Link](https://arxiv.org/abs/2410.04585)] |
+| Oncology KG | Multimodal integration for clinical phenotyping and precision oncology | Clinical Notes + Structured EHR Records | [[Link](https://doi.org/10.64898/2026.03.05.26347717)] |
+| KRAGEN | Converts multiple KGs into hybrid vector-graph | Heterogeneous Biomedical KGs | [[Link](https://doi.org/10.1093/bioinformatics/btae353)] |         |
 
 ---
 
