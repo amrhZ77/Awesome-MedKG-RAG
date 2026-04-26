@@ -179,13 +179,13 @@ RAG systems. In this paper, we conduct a survey of KG-based RAG applications in 
 | PrimeKG | Disease-centric, high-quality integrated KG | 20 Biomedical Databases | [[Link 1](https://doi.org/10.1101/2022.05.01.489928), [Link 2](https://arxiv.org/abs/2402.07016), [Link 3](https://arxiv.org/abs/2410.04660), [Link 4](https://arxiv.org/abs/2409.04181), [Link 5](https://www.mdpi.com/2079-9292/14/1/154)] |
 | CMeKG, CPubMed-KG, Disease-KG | Open KGs for Chinese medical QA and IE | Chinese Medical KGs | [[Link 1], [Link 2](https://aclanthology.org/2025.acl-long.558/), [Link 3](https://aclanthology.org/2025.acl-long.580/)] |
 | HPO (Human Phenotype Ontology) | Standardized phenotype vocabulary; used in rare disease | Biomedical Databases | [[Link 1](https://doi.org/10.1016/j.ajhg.2008.09.017), [Link 2](https://doi.org/10.1038/s41746-025-01955-x), [Link 3](https://arxiv.org/abs/2504.19667)] |
-| CKG (Clinical Knowledge Graph) | Graph supports drug repurposing and discovery | Biomedical Databases | [[Link 1](https://www.semanticscholar.org/paper/2a95812e6e564769cf1352ee1bc1bb9d2b9419b9)] |
-| SPOKE | 160M edges; broad biomedical scope | Multi-domain Property Graph | [[Link 1](https://doi.org/10.1093/bioinformatics/btad080)] |
-| Wikidata | Used for schema alignment tasks | General/Open KG | [[Link 1](https://doi.org/10.1016/j.jbi.2019.103292)] |
+| CKG (Clinical Knowledge Graph) | Graph supports drug repurposing and discovery | Biomedical Databases | [[Link](https://www.semanticscholar.org/paper/2a95812e6e564769cf1352ee1bc1bb9d2b9419b9)] |
+| SPOKE | 160M edges; broad biomedical scope | Multi-domain Property Graph | [[Link](https://doi.org/10.1093/bioinformatics/btad080)] |
+| Wikidata | Used for schema alignment tasks | General/Open KG | [[Link](https://doi.org/10.1016/j.jbi.2019.103292)] |
 | Hetionet | Drug-disease modeling; heterogeneous types | Biomedical Relationships | [[Link 1](https://doi.org/10.7554/elife.26726), [Link 2](https://arxiv.org/abs/2407.14030), [Link 3](https://arxiv.org/abs/2404.07103)] |
 | DrMo | Focused on dental restorative material ontology | Dental Ontology | [[Link 1](https://doi.org/10.1177/15705838241296446), [Link 2](https://doi.org/10.3233/faia231135), [Link 3](https://doi.org/10.1186/s13326-020-00222-0), [Link 4](https://doi.org/10.1045/december2000-weibel), [Link 5](https://www.semanticscholar.org/paper/e5d477e668240a857db6da024288618c267baef0)] |
 | DrugCentral + CTD + UMLS | Used to benchmark biomedical RAG pipelines | Drug Disease Data | [[Link 1](https://doi.org/10.1093/nar/gkh061), [Link 2](https://doi.org/10.1093/nar/gkw993)] |
-| ICD-9/10-CM RDF Ontology | Government-sourced ICD ontology via RDF | Government Standards | [[Link 1](https://arxiv.org/abs/2502.18992)] |
+| ICD-9/10-CM RDF Ontology | Government-sourced ICD ontology via RDF | Government Standards | [[Link](https://arxiv.org/abs/2502.18992)] |
 | Mondo Disease Ontology | Harmonizes 25,000+ disease entities | Unified Disease Ontology | [[Link 1](https://doi.org/10.1093/genetics/iyaf215), [Link 2](https://doi.org/10.1093/nar/gki033), [Link 3](https://pubmed.ncbi.nlm.nih.gov/18389888/), [Link 4](https://pubmed.ncbi.nlm.nih.gov/17095826/)] |
 
 ---
@@ -197,13 +197,13 @@ RAG systems. In this paper, we conduct a survey of KG-based RAG applications in 
 | RadGraph | Entity-relation extraction for radiology domains | Radiology Reports | [[Link 1](https://arxiv.org/abs/2106.14463), [Link 2](https://arxiv.org/abs/2408.14397), [Link 3](https://arxiv.org/abs/2410.04749), [Link 4](https://arxiv.org/abs/2406.15045), [Link 5](https://doi.org/10.18653/v1/2024.findings-acl.765)] |
 | NetMe 2.0 | NLP pipeline extracts BKGs from PDFs | PubMed Central | [[Link 1](https://doi.org/10.1093/bioinformatics/btae194)] |
 | PubMed-KG | Automates entity and relation extraction from abstracts | Biomedical Abstracts | [[Link 1](https://arxiv.org/abs/2402.12352), [Link 2](https://arxiv.org/abs/2212.00223), [Link 3](https://doi.org/10.1145/3458754)] |
-| Know2BIO | Dynamically updates from multiple biomedical corpora | 30 Biomedical Data Sources | [[Link 1](https://arxiv.org/abs/2310.03221)] |
-| AMD-KG | GPT-based pipeline for Age-related Macular Degeneration (AMD) | Biomedical Abstracts | [[Link 1](https://www.sciencedirect.com/science/article/pii/S1877050924030205)] |
-| TCM-KG | GPT-assisted subject–predicate–object extraction in traditional Chinese medicine | Chinese Textbooks | [[Link 1](https://arxiv.org/abs/2502.09156)] |
-| Symptom-Condition-Action KG | Reflects decision-making flow in emergency care | Triage Books | [[Link 1](https://doi.org/10.1093/jamia/ocaf059)] |
-| EbmKG | Large hypergraph for evidence-based question answering | Clinical Documents (Bilingual) | [[Link 1](https://arxiv.org/abs/2503.16530)] |
+| Know2BIO | Dynamically updates from multiple biomedical corpora | 30 Biomedical Data Sources | [[Link](https://arxiv.org/abs/2310.03221)] |
+| AMD-KG | GPT-based pipeline for Age-related Macular Degeneration (AMD) | Biomedical Abstracts | [[Link](https://www.sciencedirect.com/science/article/pii/S1877050924030205)] |
+| TCM-KG | GPT-assisted subject–predicate–object extraction in traditional Chinese medicine | Chinese Textbooks | [[Link](https://arxiv.org/abs/2502.09156)] |
+| Symptom-Condition-Action KG | Reflects decision-making flow in emergency care | Triage Books | [[Link](https://doi.org/10.1093/jamia/ocaf059)] |
+| EbmKG | Large hypergraph for evidence-based question answering | Clinical Documents (Bilingual) | [[Link](https://arxiv.org/abs/2503.16530)] |
 | Drug Label Entity Graph | Constructs KG from prescribing information and drug leaflets | Drug Leaflets | [[Link 1](https://arxiv.org/abs/2509.26128), [Link 2](https://doi.org/10.1186/s13326-025-00332-7), [Link 3](https://doi.org/10.1093/jamiaopen/ooaf167)] |
-| BioStrataKG | Merges entity-level and document-level graphs for multi-hop reasoning | Biomedical Literature | [[Link 1](https://doi.org/10.1093/gigascience/giaf109)] |
+| BioStrataKG | Merges entity-level and document-level graphs for multi-hop reasoning | Biomedical Literature | [[Link](https://doi.org/10.1093/gigascience/giaf109)] |
 | Cross-Document KG | LLM-based cross-document extraction and fusion | Heterogeneous Biomedical Corpora | [[Link 1](https://doi.org/10.1109/cai64502.2025.00075), [Link 2](https://www.semanticscholar.org/paper/40cf55263745ddb9d3c7ead273a66a923600d2a8), [Link 3](https://doi.org/10.18653/v1/2025.emnlp-main.1549), [Link 4](https://doi.org/10.64898/2026.01.14.699420), [Link 5](https://openreview.net/pdf?id=9FKXvTdAAL)] |
 
 ---
@@ -212,20 +212,20 @@ RAG systems. In this paper, we conduct a survey of KG-based RAG applications in 
 
 | **Example KG / System** | **Remarks** | **Data Source Type** | **Link** |
 | :--- | :--- | :--- | :--- |
-| Vanderbilt EHR KG | Large-scale graph constructed from real-world clinical records | Clinical Notes (large-scale) | [[Link 1](https://pubmed.ncbi.nlm.nih.gov/38968598/)] |
-| Diabetes EHR KG | Structured diabetes-specific KG | Clinical Records + Surveys | [[Link 1](https://doi.org/10.1109/BigData62323.2024.10825608)] |
-| Retina Disease KG | 360K notes | EMR from 10,000 Patients | [[Link 1](http://dx.doi.org/10.18653/v1/2024.bionlp-1.23)] |
-| Visit Record KG | Captures cross-departmental diagnostic patterns | 125K Outpatient Visit Records | [[Link 1](https://arxiv.org/abs/2501.02727)] |
-| MIMIC-III Augmented KG | Enriched with textual features (e.g. illness history) | MIMIC-III Admission Records | [[Link 1](https://doi.org/10.1109/BigData62323.2024.10826117)] |
-| RadGraph + MIMIC-CXR KG | Thoracic disease graph | Radiology Reports + CXR EHR Dataset | [[Link 1](https://doi.org/10.18653/v1/2024.findings-acl.765)] |
-| SNOMED CT Refined KG | Real-clinic refinement of clinical terminology | Tertiary Hospital EHR Annotations | [[Link 1](https://arxiv.org/abs/2501.06465)] |
-| Wearable Sensor + Diary Health Graph | Personal health graphs derived from behavioral and longitudinal signals | Sensors + Patient Diaries | [[Link 1](https://doi.org/10.2196/54263)] |
-| ICD-11-based Diagnostic KG | GPT-based reasoning over ICD hierarchy | ICD-11 Hierarchy + EHRs | [[Link 1](https://arxiv.org/abs/2502.04413)] |
-| REALM | Integrates clinical notes, laboratory data, and imaging | Multimodal EHRs | [[Link 1](https://arxiv.org/abs/2504.10499)] |
-| Sepsis Multi-center KG | GPT-4 extraction over multi-center data | Multi-center Sepsis Database (MSD) | [[Link 1](https://doi.org/10.2196/65537)] |
-| Breast Cancer Personal Health KG (PHKG) | Harmonizes diagnosis, pathology, treatment, and follow-up EHRs | Multi-center Oncology EHRs | [[Link 1](https://europepmc.org/article/ppr/ppr1153021)] |
-| Temporal KG (TKG) | Time-stamped events and patient trajectories | Longitudinal EHRs | [[Link 1](https://ceur-ws.org/Vol-3833/paper6.pdf)] |
-| CTKGR (Pneumonia TKG) | Temporal KG with GCN+RNN+attention for in-hospital event prediction | Longitudinal Pneumonia EHRs | [[Link 1](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5395811)] |
+| Vanderbilt EHR KG | Large-scale graph constructed from real-world clinical records | Clinical Notes (large-scale) | [[Link](https://pubmed.ncbi.nlm.nih.gov/38968598/)] |
+| Diabetes EHR KG | Structured diabetes-specific KG | Clinical Records + Surveys | [[Link](https://doi.org/10.1109/BigData62323.2024.10825608)] |
+| Retina Disease KG | 360K notes | EMR from 10,000 Patients | [[Link](http://dx.doi.org/10.18653/v1/2024.bionlp-1.23)] |
+| Visit Record KG | Captures cross-departmental diagnostic patterns | 125K Outpatient Visit Records | [[Link](https://arxiv.org/abs/2501.02727)] |
+| MIMIC-III Augmented KG | Enriched with textual features (e.g. illness history) | MIMIC-III Admission Records | [[Link](https://doi.org/10.1109/BigData62323.2024.10826117)] |
+| RadGraph + MIMIC-CXR KG | Thoracic disease graph | Radiology Reports + CXR EHR Dataset | [[Link](https://doi.org/10.18653/v1/2024.findings-acl.765)] |
+| SNOMED CT Refined KG | Real-clinic refinement of clinical terminology | Tertiary Hospital EHR Annotations | [[Link](https://arxiv.org/abs/2501.06465)] |
+| Wearable Sensor + Diary Health Graph | Personal health graphs derived from behavioral and longitudinal signals | Sensors + Patient Diaries | [[Link](https://doi.org/10.2196/54263)] |
+| ICD-11-based Diagnostic KG | GPT-based reasoning over ICD hierarchy | ICD-11 Hierarchy + EHRs | [[Link](https://arxiv.org/abs/2502.04413)] |
+| REALM | Integrates clinical notes, laboratory data, and imaging | Multimodal EHRs | [[Link](https://arxiv.org/abs/2504.10499)] |
+| Sepsis Multi-center KG | GPT-4 extraction over multi-center data | Multi-center Sepsis Database (MSD) | [[Link](https://doi.org/10.2196/65537)] |
+| Breast Cancer Personal Health KG (PHKG) | Harmonizes diagnosis, pathology, treatment, and follow-up EHRs | Multi-center Oncology EHRs | [[Link](https://europepmc.org/article/ppr/ppr1153021)] |
+| Temporal KG (TKG) | Time-stamped events and patient trajectories | Longitudinal EHRs | [[Link](https://ceur-ws.org/Vol-3833/paper6.pdf)] |
+| CTKGR (Pneumonia TKG) | Temporal KG with GCN+RNN+attention for in-hospital event prediction | Longitudinal Pneumonia EHRs | [[Link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5395811)] |
 
 ---
 ### 🔀 Hybrid KGs
