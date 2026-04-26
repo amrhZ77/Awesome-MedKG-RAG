@@ -208,13 +208,24 @@ RAG systems. In this paper, we conduct a survey of KG-based RAG applications in 
 
 ---
 
-### 🏥 Built from Electronic Health Records (EHRs)
-| **Name**         | **Statistics and Description**                                                                                  | **Modalities**   | **Link**                                                                                             |
-|------------------|------------------------------------------------------------------------------------------------------------------|------------------|-----------------------------------------------------------------------------------------------------|
-| LibriSpeech     | 1,000 hours of read English speech with corresponding text; ASR corpus based on audiobooks.                     | Audio, Text      | [LibriSpeech](https://www.openslr.org/12)                                                           |
-| SpeechBrown     | 55K paired speech-text samples; 15 categories covering diverse topics from religion to fiction.                 | Audio, Text      | [SpeechBrown](https://huggingface.co/datasets/llm-lab/SpeechBrown)                                   |
-| AudioCap        | 46K audio clips paired with human-written text captions.                                                       | Audio, Text      | [AudioCaps](https://audiocaps.github.io/)                                                           |
-| AudioSet        | 2M human-labeled sound clips from YouTube across diverse audio event classes (e.g., music or environmental).     | Audio            | [AudioSet](https://research.google.com/audioset/)                                                   |
+### 🏥 Constructed from EHRs (Electronic Health Records)
+
+| **Example KG / System** | **Remarks** | **Data Source Type** | **Link** |
+| :--- | :--- | :--- | :--- |
+| Vanderbilt EHR KG | Large-scale graph constructed from real-world clinical records | Clinical Notes (large-scale) | [[Link 1](https://pubmed.ncbi.nlm.nih.gov/38968598/)] |
+| Diabetes EHR KG | Structured diabetes-specific KG | Clinical Records + Surveys | [[Link 1](https://doi.org/10.1109/BigData62323.2024.10825608)] |
+| Retina Disease KG | 360K notes | EMR from 10,000 Patients | [[Link 1](http://dx.doi.org/10.18653/v1/2024.bionlp-1.23)] |
+| Visit Record KG | Captures cross-departmental diagnostic patterns | 125K Outpatient Visit Records | [[Link 1](https://arxiv.org/abs/2501.02727)] |
+| MIMIC-III Augmented KG | Enriched with textual features (e.g. illness history) | MIMIC-III Admission Records | [[Link 1](https://doi.org/10.1109/BigData62323.2024.10826117)] |
+| RadGraph + MIMIC-CXR KG | Thoracic disease graph | Radiology Reports + CXR EHR Dataset | [[Link 1](https://doi.org/10.18653/v1/2024.findings-acl.765)] |
+| SNOMED CT Refined KG | Real-clinic refinement of clinical terminology | Tertiary Hospital EHR Annotations | [[Link 1](https://arxiv.org/abs/2501.06465)] |
+| Wearable Sensor + Diary Health Graph | Personal health graphs derived from behavioral and longitudinal signals | Sensors + Patient Diaries | [[Link 1](https://doi.org/10.2196/54263)] |
+| ICD-11-based Diagnostic KG | GPT-based reasoning over ICD hierarchy | ICD-11 Hierarchy + EHRs | [[Link 1](https://arxiv.org/abs/2502.04413)] |
+| REALM | Integrates clinical notes, laboratory data, and imaging | Multimodal EHRs | [[Link 1](https://arxiv.org/abs/2504.10499)] |
+| Sepsis Multi-center KG | GPT-4 extraction over multi-center data | Multi-center Sepsis Database (MSD) | [[Link 1](https://doi.org/10.2196/65537)] |
+| Breast Cancer Personal Health KG (PHKG) | Harmonizes diagnosis, pathology, treatment, and follow-up EHRs | Multi-center Oncology EHRs | [[Link 1](https://europepmc.org/article/ppr/ppr1153021)] |
+| Temporal KG (TKG) | Time-stamped events and patient trajectories | Longitudinal EHRs | [[Link 1](https://ceur-ws.org/Vol-3833/paper6.pdf)] |
+| CTKGR (Pneumonia TKG) | Temporal KG with GCN+RNN+attention for in-hospital event prediction | Longitudinal Pneumonia EHRs | [[Link 1](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5395811)] |
 
 ---
 ### 🔀 Hybrid KGs
