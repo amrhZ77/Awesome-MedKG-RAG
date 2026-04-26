@@ -191,30 +191,20 @@ RAG systems. In this paper, we conduct a survey of KG-based RAG applications in 
 ---
 
 ### 📰 Constructed from Medical Literature
-| **Name**         | **Statistics and Description**                                                                                  | **Modalities**   | **Link**                                                                                             |
-|------------------|------------------------------------------------------------------------------------------------------------------|------------------|-----------------------------------------------------------------------------------------------------|
-| BDD-X           | 77 hours of driving videos with expert textual explanations; for explainable driving behavior.                  | Video, Text      | [BDD-X](https://github.com/JinkyuKimUCB/BDD-X-dataset)                                              |
-| YouCook2        | 2,000 cooking videos with aligned descriptions; focused on video–text tasks.                                   | Video, Text      | [YouCook2](https://youcook2.eecs.umich.edu/)                                                        |
-| ActivityNet     | 20,000 videos with multiple captions; used for video understanding and captioning.                              | Video, Text      | [ActivityNet](http://activity-net.org/)                                                             |
-| SoccerNet       | Videos and metadata for 550 soccer games; includes transcribed commentary and key event annotations.            | Video, Text      | [SoccerNet](https://www.soccer-net.org/)                                                            |
-| MSR-VTT         | 10,000 videos with 20 captions each; a large video description dataset.                                         | Video, Text      | [MSR-VTT](https://ms-multimedia-challenge.com/2016/dataset)                                         |
-| MSVD            | 1,970 videos with approximately 40 captions per video.                                                         | Video, Text      | [MSVD](https://www.cs.utexas.edu/~ml/clamp/videoDescription/)                                       |
-| LSMDC           | 118,081 video–text pairs from 202 movies; a movie description dataset.                                         | Video, Text      | [LSMDC](https://sites.google.com/site/describingmovies/)                                            |
-| DiDemo          | 10,000 videos with four concatenated captions per video; with temporal localization of events.                  | Video, Text      | [DiDemo](https://github.com/LisaAnne/TemporalLanguageRelease)                                       |
-| Breakfast            | 1,712 videos of breakfast preparation; one of the largest fully annotated video datasets.                       | Video, Text      | [Breakfast](https://serre-lab.clps.brown.edu/resource/breakfast-actions-dataset/)                   |
-| COIN                 | 11,827 instructional YouTube videos across 180 tasks; for comprehensive instructional video analysis.            | Video, Text      | [COIN](https://coin-dataset.github.io/)                                                             |
-| MSRVTT-QA            | Video question answering benchmark.                                                                             | Video, Text      | [MSRVTT-QA](https://github.com/xudejing/video-question-answering)                                   |
-| MSVD-QA              | 1,970 video clips with approximately 50.5K QA pairs; video QA dataset.                                          | Video, Text      | [MSVD-QA](https://github.com/xudejing/video-question-answering)                                     |
-| ActivityNet-QA       | 58,000 human–annotated QA pairs on 5,800 videos; benchmark for video QA models.                                 | Video, Text      | [ActivityNet-QA](https://github.com/MILVLG/activitynet-qa)                                          |
-| EpicKitchens-100     | 700 videos (100 hours of cooking activities) for online action prediction; egocentric vision dataset.           | Video, Text      | [EPIC-KITCHENS-100](https://epic-kitchens.github.io/2021/)                                         |
-| Ego4D                | 4.3M video–text pairs for egocentric videos; massive-scale egocentric video dataset.                            | Video, Text      | [Ego4D](https://ego4d-data.org/)                                                                    |
-| HowTo100M            | 136M video clips with captions from 1.2M YouTube videos; for learning text–video embeddings.                    | Video, Text      | [HowTo100M](https://www.di.ens.fr/willow/research/howto100m/)                                       |
-| CharadesEgo          | 68,536 activity instances from ego–exo videos; used for evaluation.                                             | Video, Text      | [Charades-Ego](https://prior.allenai.org/projects/charades-ego)                                     |
-| ActivityNet Captions | 20K videos with 3.7 temporally localized sentences per video; dense-captioning events in videos.                 | Video, Text      | [ActivityNet Captions](https://cs.stanford.edu/people/ranjaykrishna/densevid/)                      |
-| VATEX                | 34,991 videos, each with multiple captions; a multilingual video-and-language dataset.                          | Video, Text      | [VATEX](https://eric-xw.github.io/vatex-website/)                                                   |
-| Charades             | 9,848 video clips with textual descriptions; a multimodal research dataset.                                     | Video, Text      | [Charades](https://allenai.org/plato/charades/)                                                     |
-| WebVid               | 10M video–text pairs (refined to WebVid-Refined-1M).                                                            | Video, Text      | [WebVid](https://github.com/m-bain/webvid)                                                          |
-| Youku-mPLUG          | Chinese dataset with 10M video–text pairs (refined to Youku-Refined-1M).                                        | Video, Text      | [Youku-mPLUG](https://github.com/X-PLUG/Youku-mPLUG)   
+
+| **Example KG / System** | **Remarks** | **Data Source Type** | **Link** |
+| :--- | :--- | :--- | :--- |
+| RadGraph | Entity-relation extraction for radiology domains | Radiology Reports | [[Link 1](https://arxiv.org/abs/2106.14463), [Link 2](https://arxiv.org/abs/2408.14397), [Link 3](https://arxiv.org/abs/2410.04749), [Link 4](https://arxiv.org/abs/2406.15045), [Link 5](https://doi.org/10.18653/v1/2024.findings-acl.765)] |
+| NetMe 2.0 | NLP pipeline extracts BKGs from PDFs | PubMed Central | [[Link 1](https://doi.org/10.1093/bioinformatics/btae194)] |
+| PubMed-KG | Automates entity and relation extraction from abstracts | Biomedical Abstracts | [[Link 1](https://arxiv.org/abs/2402.12352), [Link 2](https://arxiv.org/abs/2212.00223), [Link 3](https://doi.org/10.1145/3458754)] |
+| Know2BIO | Dynamically updates from multiple biomedical corpora | 30 Biomedical Data Sources | [[Link 1](https://arxiv.org/abs/2310.03221)] |
+| AMD-KG | GPT-based pipeline for Age-related Macular Degeneration (AMD) | Biomedical Abstracts | [[Link 1](https://www.sciencedirect.com/science/article/pii/S1877050924030205)] |
+| TCM-KG | GPT-assisted subject–predicate–object extraction in traditional Chinese medicine | Chinese Textbooks | [[Link 1](https://arxiv.org/abs/2502.09156)] |
+| Symptom-Condition-Action KG | Reflects decision-making flow in emergency care | Triage Books | [[Link 1](https://doi.org/10.1093/jamia/ocaf059)] |
+| EbmKG | Large hypergraph for evidence-based question answering | Clinical Documents (Bilingual) | [[Link 1](https://arxiv.org/abs/2503.16530)] |
+| Drug Label Entity Graph | Constructs KG from prescribing information and drug leaflets | Drug Leaflets | [[Link 1](https://arxiv.org/abs/2509.26128), [Link 2](https://doi.org/10.1186/s13326-025-00332-7), [Link 3](https://doi.org/10.1093/jamiaopen/ooaf167)] |
+| BioStrataKG | Merges entity-level and document-level graphs for multi-hop reasoning | Biomedical Literature | [[Link 1](https://doi.org/10.1093/gigascience/giaf109)] |
+| Cross-Document KG | LLM-based cross-document extraction and fusion | Heterogeneous Biomedical Corpora | [[Link 1](https://doi.org/10.1109/cai64502.2025.00075), [Link 2](https://www.semanticscholar.org/paper/40cf55263745ddb9d3c7ead273a66a923600d2a8), [Link 3](https://doi.org/10.18653/v1/2025.emnlp-main.1549), [Link 4](https://doi.org/10.64898/2026.01.14.699420), [Link 5](https://openreview.net/pdf?id=9FKXvTdAAL)] |
 
 ---
 
