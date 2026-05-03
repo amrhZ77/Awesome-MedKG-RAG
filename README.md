@@ -161,7 +161,7 @@ RAG systems. In this paper, we conduct a survey of KG-based RAG applications in 
 
 ## Papers by Category
 
-## Source of the Medical Kg
+## Source of the Medical KG
 <img width="712" height="382" alt="image" src="https://github.com/user-attachments/assets/0c73fb51-e675-44d1-8814-0ccc55f23d65" />
 
 
@@ -255,6 +255,7 @@ RAG systems. In this paper, we conduct a survey of KG-based RAG applications in 
 
 ---
 
+## KG Scope
 
 ### 🎯 Focused-Domain KGs
 | **Name**         | **Statistics and Description**                                                                                  | **Modalities**   | **Link**                                                                                             |
@@ -289,62 +290,98 @@ RAG systems. In this paper, we conduct a survey of KG-based RAG applications in 
 
 ## 🏗 KG Structure
 
+### Ontology-Based Hierarchical
+### Heterogeneous Multi-Modal
+### Rule-Based Schema-Driven
+### Learned Embedding-Enhanced
 
+## KG Dynamics
+### Static KGs
+### Dynamically Updated KGs
 ---
 
 ## 🔍 Retrieval Strategies for Medical Knowledge Graphs
 ### 🔬 Granularity
-| Title                                                                                                                    | Venue                                      | Date    | Paper Link                                                            | Project Page                                                                                                                                                                         |
-| :----------------------------------------------------------------------------------------------------------------------- | :----------------------------------------- | :------ | :-------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **EviAgent: Evidence-Driven Agent for Radiology Report Generation** | arXiv | 2026.03 | [Paper](https://arxiv.org/abs/2603.13956) | Not Available |
-| **Agentic Automation of BT-RADS Scoring: End-to-End Multi-Agent System for Standardized Brain Tumor Follow-up Assessment** | arXiv | 2026.03 | [Paper](https://arxiv.org/abs/2603.21494) | Not Available |
-| **DUCX: Decomposing Unfairness in Tool-Using Chest X-ray Agents** | arXiv | 2026.03 | [Paper](https://arxiv.org/abs/2603.00777) | Not Available |
-| **Can Agents Distinguish Visually Hard-to-Separate Diseases in a Zero-Shot Setting?** | arXiv | 2026.02 | [Paper](https://arxiv.org/abs/2602.22959) | ![Star](https://img.shields.io/github/stars/TruhnLab/Contrastive-Agent-Reasoning.svg?style=social&label=Star) <br> [GitHub](https://github.com/TruhnLab/Contrastive-Agent-Reasoning) |
-| **Which Tool Response Should I Trust? Tool-Expertise-Aware CXR Agent with Multimodal Agentic Learning** | arXiv | 2026.02 | [Paper](https://arxiv.org/abs/2602.21517) | Not Available |
-| **Perfusion Imaging and Single Material Reconstruction in Polychromatic Photon Counting CT** | arXiv | 2026.02 | [Paper](https://arxiv.org/abs/2602.02713) | ![Star](https://img.shields.io/github/stars/voilalab/VI-PRISM.svg?style=social&label=Star) <br> [GitHub](https://github.com/voilalab/VI-PRISM) |
-| **Route, Retrieve, Reflect, Repair: Self-Improving Agentic Framework for Visual Detection** | arXiv | 2026.01 | [Paper](https://arxiv.org/abs/2601.08192) | ![Star](https://img.shields.io/github/stars/faiyazabdullah/MultimodalMedAgent.svg?style=social&label=Star) <br> [GitHub](https://github.com/faiyazabdullah/MultimodalMedAgent) |
-| **Explainable Agentic AI Framework for Acute Ischemic Stroke Imaging Decisions** | arXiv | 2026.01 | [Paper](https://arxiv.org/abs/2601.01008) | Not Available |
-| **LungNoduleAgent: A Collaborative Multi-Agent System for Precision Diagnosis of Lung Nodules** | AAAI | 2026.1 | [Paper](https://arxiv.org/abs/2511.21042) | ![Star](https://img.shields.io/github/stars/ImYangC7/LungNoduleAgent.svg?style=social&label=Star) <br> [GitHub](https://github.com/ImYangC7/LungNoduleAgent) 
-| **Bidirectional human-AI collaboration in brain tumour assessments improves both expert human and AI agent performance** | arXiv | 2025.12 | [Paper](https://arxiv.org/abs/2512.19707) | Not Available |
-| **INFORM-CT: INtegrating LLMs and VLMs FOR Incidental Findings Management in Abdominal CT** | arXiv | 2025.12 | [Paper](https://arxiv.org/abs/2512.14732) | Not Available |
-| **Radiologist Copilot: Agentic AI Assistant for Holistic Radiology Reporting with Quality Control**              | arXiv | 2025.12 | [Paper](https://arxiv.org/abs/2512.02814)                | Not Available                                                                                                                                                   |
-| **A Multi-Agent System for Complex Reasoning in Radiology Visual Question Answering**                                    | arXiv                                      | 2025.08 | [Paper](http://arxiv.org/abs/2508.02841v1)                            | Not Available                                                                                                                                                                        |
-| **AT-CXR: Uncertainty-Aware Agentic Triage for Chest X-rays**                                                            | arXiv                                      | 2025.08 | [Paper](http://arxiv.org/abs/2508.19322v1)                            | ![Star](https://img.shields.io/github/stars/XLIAaron/uncertainty-aware-cxr-agent.svg?style=social&label=Star) <br> [GitHub](https://github.com/XLIAaron/uncertainty-aware-cxr-agent) |
-| **PASS: Probabilistic Agentic Supernet Sampling for Interpretable and Adaptive Chest X-Ray Reasoning**                   | arXiv                                      | 2025.08 | [Paper](http://arxiv.org/abs/2508.10501v1)                            | ![Star](https://img.shields.io/github/stars/ys-feng/PASS-Code.svg?style=social&label=Star) <br> [GitHub](https://github.com/ys-feng/PASS-Code)                                       |
-| **RadFabric: Agentic AI System with Reasoning Capability for Radiology**                                                 | arXiv                                      | 2025.06 | [Paper](https://arxiv.org/abs/2506.14142)                             | [Project](https://yidong11.github.io/Towards-Multi-Modal-Agentic-AI-System-for-Chest-X-Ray/)                                                                                         |
-| **A Multimodal Multi-Agent Framework for Radiology Report Generation**                                                   | arXiv                                      | 2025.05 | [Paper](http://arxiv.org/abs/2505.09787v1)                            | Not Available                                                                                                                                                                        |
-| **CT-Agent: A Multimodal-LLM Agent for 3D CT Radiology Question Answering**                                              | arXiv                                      | 2025.05 | [Paper](http://arxiv.org/abs/2505.16229v1)                            | Not Available                                                                                                                                                                        |
-| **MedRAX: Medical reasoning agent for chest x-ray**                                                                      | ICML                                      | 2025.02 | [Paper](http://arxiv.org/abs/2502.02673v2)                            | ![Star](https://img.shields.io/github/stars/bowang-lab/MedRAX.svg?style=social&label=Star) <br> [GitHub](https://github.com/bowang-lab/MedRAX)                                       |
 
 ---
 
 ### 🔵 Node-Centric Level
-| Title                                                                                                             | Venue         | Date    | Paper Link                                                | Project Page                                                                                                                                                               |
-| :---------------------------------------------------------------------------------------------------------------- | :------------ | :------ | :-------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Computational Pathology in the Era of Emerging Foundation and Agentic AI -- International Expert Perspectives** | arXiv | 2026.03 | [Paper](https://arxiv.org/abs/2603.05884) | Not Available |
-| **LAMMI-Pathology: A Tool-Centric Bottom-Up LVLM-Agent Framework for Molecularly Informed Medical Intelligence** | arXiv | 2026.02 | [Paper](https://arxiv.org/abs/2602.18773) | Not Available |
-| **SurvAgent: Hierarchical CoT-Enhanced Case Banking and Dichotomy-Based Multi-Agent System for Multimodal Survival Prediction** | arXiv | 2025.11 | [Paper](https://arxiv.org/abs/2511.16635)                | Not Available |
-| **GMAT: Grounded Multi-Agent Clinical Description Generation for Text Encoder in Vision-Language MIL**            | arXiv         | 2025.08 | [Paper](http://arxiv.org/abs/2508.01293v1)                | Not Available                                                                                                                                                              |
-| **Patho-AgenticRAG: Towards Multimodal Agentic Retrieval-Augmented Generation for Pathology VLMs**                | arXiv         | 2025.08 | [Paper](http://arxiv.org/abs/2508.02258v1)                | ![Star](https://img.shields.io/github/stars/Wenchuan-Zhang/Patho-AgenticRAG.svg?style=social&label=Star) <br> [GitHub](https://github.com/Wenchuan-Zhang/Patho-AgenticRAG) |
-| **Evidence-based diagnostic reasoning with multi-agent copilot for human pathology**                              | arXiv         | 2025.06 | [Paper](http://arxiv.org/abs/2506.20964v1)                | Not Available                                                                                                                                                              |
-| **CPathAgent: An Agent-based Foundation Model for Interpretable High-Resolution Pathology Image Analysis**        | NeurIPS        | 2025.05 | [Paper](http://arxiv.org/abs/2505.20510v1)                | Not Available                                                                                                                                                              |
-| **PathFinder: A Multi-Modal Multi-Agent System for Medical Diagnostic Decision-Making Applied to Histopathology** | ICCV         | 2025.02 | [Paper](https://arxiv.org/abs/2502.08916)                 | [project](https://pathfinder-dx.github.io/)  ![Star](https://img.shields.io/github/stars/ghezloo/PathFinder.svg?style=social&label=Star) <br> [GitHub](https://github.com/ghezloo/PathFinder)                                                                                                                              |
-| **WSI-Agents: A Collaborative Multi-Agent System for Multi-Modal Whole Slide Image Analysis**                     | MICCAI (Oral) | 2025    | [Paper](https://arxiv.org/abs/2507.14680)                 | ![Star](https://img.shields.io/github/stars/XinhengLyu/WSI-Agents.svg?style=social&label=Star) <br> [GitHub](https://github.com/XinhengLyu/WSI-Agents)                     |
-| **Path-RAG: Knowledge-Guided Key Region Retrieval for Open-ended Pathology Visual Question Answering**            | MLHS          | 2025    | [Paper](https://proceedings.mlr.press/v259/naeem25a.html) | ![Star](https://img.shields.io/github/stars/embedded-robotics/path-rag.svg?style=social&label=Star) <br> [GitHub](https://github.com/embedded-robotics/path-rag)           |
-| **Pathgen-1.6m: 1.6 million pathology image-text pairs generation through multi-agent collaboration**             | ICLR (Oral)   | 2024 | [Paper](https://arxiv.org/abs/2407.00203)                 | ![Star](https://img.shields.io/github/stars/PathFoundation/PathGen-1.6M.svg?style=social&label=Star) <br> [GitHub](https://github.com/PathFoundation/PathGen-1.6M)         |
-| **PathAsst: A Generative Foundation AI Assistant towards Artificial General Intelligence of Pathology**             | AAAI   | 2024 | [Paper](https://arxiv.org/abs/2305.15072)                 | ![Star](https://img.shields.io/github/stars/superjamessyx/Generative-Foundation-AI-Assistant-for-Pathology.svg?style=social&label=Star) <br> [GitHub](https://github.com/superjamessyx/Generative-Foundation-AI-Assistant-for-Pathology)         |
+| Title | Venue | Year | Paper Link | GitHub Project |
+| :--- | :--- | :--- | :--- | :--- |
+| Graph retrieval augmented large language models for facial phenotype associated rare genetic disease | NPJ digital medicine | 2025 |  |  |
+| A retrieval-augmented knowledge mining method with deep thinking LLMs for biomedical research and clinical support | GigaScience | 2025 |  |  |
+| Clinical entity augmented retrieval for clinical information extraction | npj Digital Medicine | 2025 | [Paper](https://doi.org/10.1038/s41746-024-01377-1) |  |
+| Adaptive Knowledge Graphs Enhance Medical Question Answering: Bridging the Gap Between LLMs and Evolving Medical Knowledge | arXiv e-prints | 2025 |  |  |
+| Enhancing LLM Generation with Knowledge Hypergraph for Evidence-Based Medicine | arXiv preprint arXiv:2503.16530 | 2025 | [Paper](https://arxiv.org/abs/2503.16530) |  |
+| medIKAL: Integrating Knowledge Graphs as Assistants of LLMs for Enhanced Clinical Diagnosis on EMRs | Proceedings of the 31st International Conference o | 2025 | [Paper](https://aclanthology.org/2025.coling-main.624/) |  |
+| BioRAG: A RAG-LLM Framework for Biological Question Reasoning | arXiv preprint arXiv:2408.01107 | 2024 | [Paper](https://arxiv.org/abs/2408.01107) |  |
+| Tree-based RAG-Agent Recommendation System: A Case Study in Medical Test Data | arXiv preprint arXiv:2501.02727 | 2025 | [Paper](https://arxiv.org/abs/2501.02727) |  |
+| BioKGBench: A Knowledge Graph Checking Benchmark of AI Agent for Biomedical Science | arXiv preprint arXiv:2407.00466 | 2024 | [Paper](https://arxiv.org/abs/2407.00466) |  |
+| LAB-KG: A Retrieval-Augmented Generation Method with Knowledge Graphs for Medical Lab Test Interpretation | Proceedings of Bridging Neurons and Symbols for Na | 2025 | [Paper](https://aclanthology.org/2025.neusymbridge-1.5/) |  |
+| Preliminary analysis of the impact of lab results on large language model generated differential diagnoses | npj Digital Medicine | 2025 |  |  |
 
 ---
 
 ### 📌 Triple-Based Factual Level
-
+| Title | Venue | Year | Paper Link | GitHub Project |
+| :--- | :--- | :--- | :--- | :--- |
+| Biomedical knowledge graph-optimized prompt generation for large language models | arXiv preprint arXiv:2311.17330 | 2024 | [Paper](https://arxiv.org/abs/2311.17330) |  |
+| Using LLMs and ontologies to extract causal relationships from medical abstracts | Procedia Computer Science | 2024 | [Paper](https://www.sciencedirect.com/science/article/pii/S1877050924030205) |  |
+| Exploring the Role of Knowledge Graph-Based RAG in Japanese Medical Question Answering with Small-Scale LLMs | arXiv preprint arXiv:2504.10982 | 2025 | [Paper](https://arxiv.org/abs/2504.10982) |  |
+| TCM MLKG-RAG: Traditional Chinese Medicine Intelligent Diagnosis Based on Multi-Layer Knowledge Graph Retrieval-Augmented Generation | Unknown | 2024 | [Paper](https://doi.org/10.1109/EIECC64539.2024.10929529) |  |
+| LLaVA Needs More Knowledge: Retrieval Augmented Natural Language Generation with Knowledge Graph for Explaining Thoracic Pathologies | arXiv preprint arXiv:2410.04749 | 2024 | [Paper](https://arxiv.org/abs/2410.04749) |  |
+| Improving TCM Question Answering through Tree-Organized Self-Reflective Retrieval with LLMs | arXiv preprint arXiv:2502.09156 | 2025 | [Paper](https://arxiv.org/abs/2502.09156) |  |
+| Medical Graph RAG: Towards Safe Medical Large Language Model via Graph Retrieval-Augmented Generation | arXiv preprint arXiv:2408.04187 | 2024 | [Paper](https://arxiv.org/abs/2408.04187) |  |
+| KGARevion: An AI Agent for Knowledge-Intensive Biomedical QA | arXiv preprint arXiv:2410.04660 | 2025 | [Paper](https://arxiv.org/abs/2410.04660) |  |
+| MedEx: Enhancing Medical Question-Answering with First-Order Logic based Reasoning and Knowledge Injection | Proceedings of the 31st International Conference o | 2025 | [Paper](https://aclanthology.org/2025.coling-main.649/) |  |
+| Graphusion: A RAG Framework for Knowledge Graph Construction with a Global Perspective | arXiv preprint arXiv:2410.17600 | 2025 | [Paper](https://arxiv.org/abs/2410.17600) |  |
 ---
 
 ### 🛤 Path-Based Retrieval for Relational and Causal Reasoning
+| Title | Venue | Year | Paper Link | GitHub Project |
+| :--- | :--- | :--- | :--- | :--- |
+| RARoK:Retrieval-Augmented Reasoning on Knowledge for Medical Question Answering | 2024 IEEE International Conference on Bioinformati | 2024 | [Paper](https://doi.org/10.1109/BIBM62325.2024.10822341) |  |
+| Transforming personal health ai: Integrating knowledge and causal graphs with large language models | Proceedings of the ISCAP Conference | 2024 |  |  |
+| ChatASD: A Dialogue Framework for LLMs Enhanced by Autism Knowledge Graph Retrieval | Proceedings of the 15th ACM International Conferen | 2024 | [Paper](https://doi.org/10.1145/3698587.3701538) |  |
+| Brittleness and Promise: Knowledge Graph Based Reward Modeling for Diagnostic Reasoning | arXiv preprint arXiv:2509.18316 | 2025 | [Paper](https://arxiv.org/abs/2509.18316) |  |
+| Explainable Biomedical Hypothesis Generation via Retrieval Augmented Generation enabled Large Language Models | arXiv preprint arXiv:2407.12888 | 2024 | [Paper](https://arxiv.org/abs/2407.12888) |  |
+| Causal Graphs Meet Thoughts: Enhancing Complex Reasoning in Graph-Augmented LLMs | arXiv preprint arXiv:2501.14892 | 2025 | [Paper](https://arxiv.org/abs/2501.14892) |  |
+| Knowledge Graph-based Thought: a knowledge graph enhanced LLMs framework for pan-cancer question answering | bioRxiv | 2024 | [Paper](https://www.biorxiv.org/content/early/2024/04/20/2024.04.17.589873) |  |
+| HyKGE: A Hypothesis Knowledge Graph Enhanced RAG Framework for Accurate and Reliable Medical LLMs Responses | Proceedings of the 63rd Annual Meeting of the Asso | 2025 | [Paper](https://aclanthology.org/2025.acl-long.580/) |  |
+| GIVE: Structured Reasoning of Large Language Models with Knowledge Graph Inspired Veracity Extrapolation | arXiv preprint arXiv:2410.08475 | 2025 | [Paper](https://arxiv.org/abs/2410.08475) |  |
+| LLM-KGMQA: large language model-augmented multi-hop question-answering system based on knowledge graph in medical field | Knowledge and Information Systems | 2025 | [Paper](https://doi.org/10.1007/s10115-025-02399-1) |  |
 
 ---
 
 ### 🕸 Subgraph Retrieval for Holistic Contextualization
+| Title | Venue | Year | Paper Link | GitHub Project |
+| :--- | :--- | :--- | :--- | :--- |
+| Semantic grounding of LLMs using knowledge graphs for query reformulation in medical information retrieval | 2024 IEEE International Conference on Big Data (Bi | 2024 | [Paper](https://doi.org/10.1109/BigData62323.2024.10826117) |  |
+| Graph Chain-of-Thought: Augmenting Large Language Models by Reasoning on Graphs | arXiv preprint arXiv:2404.07103 | 2024 | [Paper](https://arxiv.org/abs/2404.07103) |  |
+| OntologyRAG: Better and Faster Biomedical Code Mapping with Retrieval-Augmented Generation (RAG) Leveraging Ontology Knowledge Graphs and Large Language Models | arXiv preprint arXiv:2502.18992 | 2025 | [Paper](https://arxiv.org/abs/2502.18992) |  |
+| RARoK:Retrieval-Augmented Reasoning on Knowledge for Medical Question Answering | 2024 IEEE International Conference on Bioinformati | 2024 | [Paper](https://doi.org/10.1109/BIBM62325.2024.10822341) |  |
+| To Enhance Graph-Based Retrieval-Augmented Generation (RAG) with Robust Retrieval Techniques | 2024 18th International Conference on Open Source  | 2024 | [Paper](https://doi.org/10.1109/ICOSST64562.2024.10871140) |  |
+| KRAGEN: a knowledge graph-enhanced RAG framework for biomedical problem solving using large language models | Bioinformatics | 2024 | [Paper](https://doi.org/10.1093/bioinformatics/btae353) |  |
+| Leveraging Multi-Agent Systems and Large Language Models for Diabetes Knowledge Graphs | 2024 IEEE International Conference on Big Data (Bi | 2024 | [Paper](https://doi.org/10.1109/BigData62323.2024.10825608) |  |
+| Enhancing LLM Generation with Knowledge Hypergraph for Evidence-Based Medicine | arXiv preprint arXiv:2503.16530 | 2025 | [Paper](https://arxiv.org/abs/2503.16530) |  |
+| Detecting emergencies in patient portal messages using large language models and knowledge graph-based retrieval-augmented generation | Journal of the American Medical Informatics Associ | 2025 |  |  |
+| Document-level Clinical Entity and Relation extraction via Knowledge Base-Guided Generation | Proceedings of the 23rd Workshop on Biomedical Nat | 2024 | [Paper](https://aclanthology.org/2024.bionlp-1.24/) |  |
+| KGARevion: An AI Agent for Knowledge-Intensive Biomedical QA | arXiv preprint arXiv:2410.04660 | 2025 | [Paper](https://arxiv.org/abs/2410.04660) |  |
+| Leveraging Medical Knowledge Graphs Into Large Language Models for Diagnosis Prediction: Design and Application Study | JMIR AI | 2025 | [Paper](http://dx.doi.org/10.2196/58670) |  |
+| Mix-of-Granularity: Optimize the Chunking Granularity for Retrieval-Augmented Generation | arXiv preprint arXiv:2406.00456 | 2025 | [Paper](https://arxiv.org/abs/2406.00456) |  |
+| Domain-Specific Retrieval-Augmented Generation Using Vector Stores, Knowledge Graphs, and Tensor Factorization | arXiv preprint arXiv:2410.02721 | 2024 | [Paper](https://arxiv.org/abs/2410.02721) |  |
+| Graphusion: A RAG Framework for Knowledge Graph Construction with a Global Perspective | arXiv preprint arXiv:2410.17600 | 2025 | [Paper](https://arxiv.org/abs/2410.17600) |  |
+| Large Language Models for Biomedical Knowledge Graph Construction: Information extraction from EMR notes | Proceedings of the 23rd Workshop on Biomedical Nat | 2024 | [Paper](http://dx.doi.org/10.18653/v1/2024.bionlp-1.23) |  |
+| KoSEL: Knowledge subgraph enhanced large language model for medical question answering | Knowledge-Based Systems | 2025 | [Paper](https://www.sciencedirect.com/science/article/pii/S0950705124014710) |  |
+| DrKGC: Dynamic Subgraph Retrieval-Augmented LLMs for Knowledge Graph Completion across General and Biomedical Domains | arXiv preprint arXiv:2506.00708 | 2025 | [Paper](https://arxiv.org/abs/2506.00708) |  |
+| Mindful-RAG: A Study of Points of Failure in Retrieval Augmented Generation | arXiv preprint arXiv:2407.12216 | 2024 | [Paper](https://arxiv.org/abs/2407.12216) |  |
+| KoSEL: Knowledge subgraph enhanced large language model for medical question answering | Knowledge-Based Systems | 2025 | [Paper](https://www.sciencedirect.com/science/article/pii/S0950705124014710) |  |
+| Graph Chain-of-Thought: Augmenting Large Language Models by Reasoning on Graphs | arXiv preprint arXiv:2404.07103 | 2024 | [Paper](https://arxiv.org/abs/2404.07103) |  |
+| Knowledge Graph-based Thought: a knowledge graph enhanced LLMs framework for pan-cancer question answering | bioRxiv | 2024 | [Paper](https://www.biorxiv.org/content/early/2024/04/20/2024.04.17.589873) |  |
+| Gnn-rag: Graph neural retrieval for large language model reasoning | arXiv preprint arXiv:2405.20139 | 2024 | [Paper](https://arxiv.org/abs/2405.20139) |  |
+| Mix-of-Granularity: Optimize the Chunking Granularity for Retrieval-Augmented Generation | arXiv preprint arXiv:2406.00456 | 2025 | [Paper](https://arxiv.org/abs/2406.00456) |  |
+| Detecting emergencies in patient portal messages using large language models and knowledge graph-based retrieval-augmented generation | Journal of the American Medical Informatics Associ | 2025 |  |  |
+| ChatASD: A Dialogue Framework for LLMs Enhanced by Autism Knowledge Graph Retrieval | Proceedings of the 15th ACM International Conferen | 2024 | [Paper](https://doi.org/10.1145/3698587.3701538) |  |
 
 ---
 
@@ -353,14 +390,91 @@ RAG systems. In this paper, we conduct a survey of KG-based RAG applications in 
 ---
 
 ### 🧮 Semantic Similarity on Graph Embeddings
+| Title | Venue | Year | Paper Link | GitHub Project |
+| :--- | :--- | :--- | :--- | :--- |
+| Fact-Aware Multimodal Retrieval Augmentation for Accurate Medical Radiology Report Generation | arXiv preprint arXiv:2407.15268 | 2025 | [Paper](https://arxiv.org/abs/2407.15268) |  |
+| REALM: RAG-Driven Enhancement of Multimodal Electronic Health Records Analysis via Large Language Models | arXiv preprint arXiv:2402.07016 | 2024 | [Paper](https://arxiv.org/abs/2402.07016) |  |
+| A RAG-based Medical Assistant Especially for Infectious Diseases | 2024 International Conference on Inventive Computa | 2024 | [Paper](https://doi.org/10.1109/ICICT60155.2024.10544639) |  |
+| ESCARGOT: an AI agent leveraging large language models, dynamic graph of thoughts, and biomedical knowledge graphs for enhanced reasoning | Bioinformatics | 2025 | [Paper](https://doi.org/10.1093/bioinformatics/btaf031) |  |
+| Explainable Biomedical Hypothesis Generation via Retrieval Augmented Generation enabled Large Language Models | arXiv preprint arXiv:2407.12888 | 2024 | [Paper](https://arxiv.org/abs/2407.12888) |  |
+| MedCT: A Clinical Terminology Graph for Generative AI Applications in Healthcare | arXiv preprint arXiv:2501.06465 | 2025 | [Paper](https://arxiv.org/abs/2501.06465) |  |
+| KoSEL: Knowledge subgraph enhanced large language model for medical question answering | Knowledge-Based Systems | 2025 | [Paper](https://www.sciencedirect.com/science/article/pii/S0950705124014710) |  |
+| Medical graph RAG: evidence-based medical large language model via graph retrieval-augmented generation | Proceedings of the 63rd Annual Meeting of the Asso | 2025 |  |  |
+| Leveraging Retrieval-Augmented Large Language Models for Dietary Recommendations With Traditional Chinese Medicine’s Medicine Food Homology: Algorithm Development and Validation | JMIR Medical Informatics | 2025 |  |  |
+| REALM: RAG-Driven Enhancement of Multimodal Electronic Health Records Analysis via Large Language Models | arXiv preprint arXiv:2402.07016 | 2024 | [Paper](https://arxiv.org/abs/2402.07016) |  |
+| Explainable Biomedical Hypothesis Generation via Retrieval Augmented Generation enabled Large Language Models | arXiv preprint arXiv:2407.12888 | 2024 | [Paper](https://arxiv.org/abs/2407.12888) |  |
+| A RAG-based Medical Assistant Especially for Infectious Diseases | 2024 International Conference on Inventive Computa | 2024 | [Paper](https://doi.org/10.1109/ICICT60155.2024.10544639) |  |
+| Bge m3-embedding: Multi-lingual, multi-functionality, multi-granularity text embeddings through self-knowledge distillation | arXiv preprint arXiv:2402.03216 | 2024 | [Paper](https://arxiv.org/abs/2402.03216) |  |
+| Document-level Clinical Entity and Relation extraction via Knowledge Base-Guided Generation | Proceedings of the 23rd Workshop on Biomedical Nat | 2024 | [Paper](https://aclanthology.org/2024.bionlp-1.24/) |  |
+| Graph-Based Retriever Captures the Long Tail of Biomedical Knowledge | arXiv preprint arXiv:2402.12352 | 2024 | [Paper](https://arxiv.org/abs/2402.12352) |  |
+
+---
+### 📖 Graph Traversal Algorithms
+| Title | Venue | Year | Paper Link | GitHub Project |
+| :--- | :--- | :--- | :--- | :--- |
+| Reasoning on Efficient Knowledge Paths:Knowledge Graph Guides Large Language Model for Domain Question Answering | arXiv preprint arXiv:2404.10384 | 2024 | [Paper](https://arxiv.org/abs/2404.10384) |  |
+| KRAGEN: a knowledge graph-enhanced RAG framework for biomedical problem solving using large language models | Bioinformatics | 2024 | [Paper](https://doi.org/10.1093/bioinformatics/btae353) |  |
+| MedEx: Enhancing Medical Question-Answering with First-Order Logic based Reasoning and Knowledge Injection | Proceedings of the 31st International Conference o | 2025 | [Paper](https://aclanthology.org/2025.coling-main.649/) |  |
+| Graph-Based Retriever Captures the Long Tail of Biomedical Knowledge | arXiv preprint arXiv:2402.12352 | 2024 | [Paper](https://arxiv.org/abs/2402.12352) |  |
+| ChatASD: A Dialogue Framework for LLMs Enhanced by Autism Knowledge Graph Retrieval | Proceedings of the 15th ACM International Conferen | 2024 | [Paper](https://doi.org/10.1145/3698587.3701538) |  |
+| KoSEL: Knowledge subgraph enhanced large language model for medical question answering | Knowledge-Based Systems | 2025 | [Paper](https://www.sciencedirect.com/science/article/pii/S0950705124014710) |  |
+| ESCARGOT: an AI agent leveraging large language models, dynamic graph of thoughts, and biomedical knowledge graphs for enhanced reasoning | Bioinformatics | 2025 | [Paper](https://doi.org/10.1093/bioinformatics/btaf031) |  |
+| Knowledge Graph-based Thought: a knowledge graph enhanced LLMs framework for pan-cancer question answering | bioRxiv | 2024 | [Paper](https://www.biorxiv.org/content/early/2024/04/20/2024.04.17.589873) |  |
+| ChatASD: A Dialogue Framework for LLMs Enhanced by Autism Knowledge Graph Retrieval | Proceedings of the 15th ACM International Conferen | 2024 | [Paper](https://doi.org/10.1145/3698587.3701538) |  |
+| LLM-KGMQA: large language model-augmented multi-hop question-answering system based on knowledge graph in medical field | Knowledge and Information Systems | 2025 | [Paper](https://doi.org/10.1007/s10115-025-02399-1) |  |
+| Graph-Based Retriever Captures the Long Tail of Biomedical Knowledge | arXiv preprint arXiv:2402.12352 | 2024 | [Paper](https://arxiv.org/abs/2402.12352) |  |
+
 
 ---
 
 ### 🎡 Adaptive Retrieval
+| Title | Venue | Year | Paper Link | GitHub Project |
+| :--- | :--- | :--- | :--- | :--- |
+| HyKGE: A Hypothesis Knowledge Graph Enhanced RAG Framework for Accurate and Reliable Medical LLMs Responses | Proceedings of the 63rd Annual Meeting of the Asso | 2025 | [Paper](https://aclanthology.org/2025.acl-long.580/) |  |
+| GIVE: Structured Reasoning of Large Language Models with Knowledge Graph Inspired Veracity Extrapolation | arXiv preprint arXiv:2410.08475 | 2025 | [Paper](https://arxiv.org/abs/2410.08475) |  |
+| KoSEL: Knowledge subgraph enhanced large language model for medical question answering | Knowledge-Based Systems | 2025 | [Paper](https://www.sciencedirect.com/science/article/pii/S0950705124014710) |  |
+| Knowledge Graph-based Retrieval-Augmented Generation for Schema Matching | arXiv preprint arXiv:2501.08686 | 2025 | [Paper](https://arxiv.org/abs/2501.08686) |  |
+| ChatASD: A Dialogue Framework for LLMs Enhanced by Autism Knowledge Graph Retrieval | Proceedings of the 15th ACM International Conferen | 2024 | [Paper](https://doi.org/10.1145/3698587.3701538) |  |
+| MedCT: A Clinical Terminology Graph for Generative AI Applications in Healthcare | arXiv preprint arXiv:2501.06465 | 2025 | [Paper](https://arxiv.org/abs/2501.06465) |  |
+| Enhancing Large Language Models with Reliable Knowledge Graphs | arXiv preprint arXiv:2506.13178 | 2025 | [Paper](https://arxiv.org/abs/2506.13178) |  |
+| Medical Graph RAG: Towards Safe Medical Large Language Model via Graph Retrieval-Augmented Generation | arXiv preprint arXiv:2408.04187 | 2024 | [Paper](https://arxiv.org/abs/2408.04187) |  |
+| Knowledge Graph-based Retrieval-Augmented Generation for Schema Matching | arXiv preprint arXiv:2501.08686 | 2025 | [Paper](https://arxiv.org/abs/2501.08686) |  |
+| Reasoning on Efficient Knowledge Paths:Knowledge Graph Guides Large Language Model for Domain Question Answering | arXiv preprint arXiv:2404.10384 | 2024 | [Paper](https://arxiv.org/abs/2404.10384) |  |
+| Semantic grounding of LLMs using knowledge graphs for query reformulation in medical information retrieval | 2024 IEEE International Conference on Big Data (Bi | 2024 | [Paper](https://doi.org/10.1109/BigData62323.2024.10826117) |  |
+| Graph Chain-of-Thought: Augmenting Large Language Models by Reasoning on Graphs | arXiv preprint arXiv:2404.07103 | 2024 | [Paper](https://arxiv.org/abs/2404.07103) |  |
+| GIVE: Structured Reasoning of Large Language Models with Knowledge Graph Inspired Veracity Extrapolation | arXiv preprint arXiv:2410.08475 | 2025 | [Paper](https://arxiv.org/abs/2410.08475) |  |
+| Path-RAG: Knowledge-Guided Key Region Retrieval for Open-ended Pathology Visual Question Answering | arXiv preprint arXiv:2411.17073 | 2024 | [Paper](https://arxiv.org/abs/2411.17073) |  |
+| Graph Chain-of-Thought: Augmenting Large Language Models by Reasoning on Graphs | arXiv preprint arXiv:2404.07103 | 2024 | [Paper](https://arxiv.org/abs/2404.07103) |  |
+| Benchmarking Retrieval-Augmented Generation for Medicine | arXiv preprint arXiv:2402.13178 | 2024 | [Paper](https://arxiv.org/abs/2402.13178) |  |
+| Semantic grounding of LLMs using knowledge graphs for query reformulation in medical information retrieval | 2024 IEEE International Conference on Big Data (Bi | 2024 | [Paper](https://doi.org/10.1109/BigData62323.2024.10826117) |  |
+| Reasoning on Efficient Knowledge Paths:Knowledge Graph Guides Large Language Model for Domain Question Answering | arXiv preprint arXiv:2404.10384 | 2024 | [Paper](https://arxiv.org/abs/2404.10384) |  |
+| Path-RAG: Knowledge-Guided Key Region Retrieval for Open-ended Pathology Visual Question Answering | arXiv preprint arXiv:2411.17073 | 2024 | [Paper](https://arxiv.org/abs/2411.17073) |  |
+| GIVE: Structured Reasoning of Large Language Models with Knowledge Graph Inspired Veracity Extrapolation | arXiv preprint arXiv:2410.08475 | 2025 | [Paper](https://arxiv.org/abs/2410.08475) |  |
 
 ---
 
 ### 🔀 Hybrid Retrieval
+| Title | Venue | Year | Paper Link | GitHub Project |
+| :--- | :--- | :--- | :--- | :--- |
+| HyKGE: A Hypothesis Knowledge Graph Enhanced RAG Framework for Accurate and Reliable Medical LLMs Responses | Proceedings of the 63rd Annual Meeting of the Asso | 2025 | [Paper](https://aclanthology.org/2025.acl-long.580/) |  |
+| GIVE: Structured Reasoning of Large Language Models with Knowledge Graph Inspired Veracity Extrapolation | arXiv preprint arXiv:2410.08475 | 2025 | [Paper](https://arxiv.org/abs/2410.08475) |  |
+| KoSEL: Knowledge subgraph enhanced large language model for medical question answering | Knowledge-Based Systems | 2025 | [Paper](https://www.sciencedirect.com/science/article/pii/S0950705124014710) |  |
+| Knowledge Graph-based Retrieval-Augmented Generation for Schema Matching | arXiv preprint arXiv:2501.08686 | 2025 | [Paper](https://arxiv.org/abs/2501.08686) |  |
+| ChatASD: A Dialogue Framework for LLMs Enhanced by Autism Knowledge Graph Retrieval | Proceedings of the 15th ACM International Conferen | 2024 | [Paper](https://doi.org/10.1145/3698587.3701538) |  |
+| MedCT: A Clinical Terminology Graph for Generative AI Applications in Healthcare | arXiv preprint arXiv:2501.06465 | 2025 | [Paper](https://arxiv.org/abs/2501.06465) |  |
+| Enhancing Large Language Models with Reliable Knowledge Graphs | arXiv preprint arXiv:2506.13178 | 2025 | [Paper](https://arxiv.org/abs/2506.13178) |  |
+| Medical Graph RAG: Towards Safe Medical Large Language Model via Graph Retrieval-Augmented Generation | arXiv preprint arXiv:2408.04187 | 2024 | [Paper](https://arxiv.org/abs/2408.04187) |  |
+| Knowledge Graph-based Retrieval-Augmented Generation for Schema Matching | arXiv preprint arXiv:2501.08686 | 2025 | [Paper](https://arxiv.org/abs/2501.08686) |  |
+| Reasoning on Efficient Knowledge Paths:Knowledge Graph Guides Large Language Model for Domain Question Answering | arXiv preprint arXiv:2404.10384 | 2024 | [Paper](https://arxiv.org/abs/2404.10384) |  |
+| Semantic grounding of LLMs using knowledge graphs for query reformulation in medical information retrieval | 2024 IEEE International Conference on Big Data (Bi | 2024 | [Paper](https://doi.org/10.1109/BigData62323.2024.10826117) |  |
+| Graph Chain-of-Thought: Augmenting Large Language Models by Reasoning on Graphs | arXiv preprint arXiv:2404.07103 | 2024 | [Paper](https://arxiv.org/abs/2404.07103) |  |
+| GIVE: Structured Reasoning of Large Language Models with Knowledge Graph Inspired Veracity Extrapolation | arXiv preprint arXiv:2410.08475 | 2025 | [Paper](https://arxiv.org/abs/2410.08475) |  |
+| Path-RAG: Knowledge-Guided Key Region Retrieval for Open-ended Pathology Visual Question Answering | arXiv preprint arXiv:2411.17073 | 2024 | [Paper](https://arxiv.org/abs/2411.17073) |  |
+| KoSEL: Knowledge subgraph enhanced large language model for medical question answering | Knowledge-Based Systems | 2025 | [Paper](https://www.sciencedirect.com/science/article/pii/S0950705124014710) |  |
+| Knowledge Graph-based Retrieval-Augmented Generation for Schema Matching | arXiv preprint arXiv:2501.08686 | 2025 | [Paper](https://arxiv.org/abs/2501.08686) |  |
+| MIRAGE: Scaling Test-Time Inference with Parallel Graph-Retrieval-Augmented Reasoning Chains | arXiv preprint arXiv:2508.18260 | 2025 | [Paper](https://arxiv.org/abs/2508.18260) |  |
+| MedCT: A Clinical Terminology Graph for Generative AI Applications in Healthcare | arXiv preprint arXiv:2501.06465 | 2025 | [Paper](https://arxiv.org/abs/2501.06465) |  |
+| Medical Graph RAG: Towards Safe Medical Large Language Model via Graph Retrieval-Augmented Generation | arXiv preprint arXiv:2408.04187 | 2024 | [Paper](https://arxiv.org/abs/2408.04187) |  |
 
 ---
 
@@ -369,10 +483,59 @@ RAG systems. In this paper, we conduct a survey of KG-based RAG applications in 
 ---
 
 ### ➡ Direct Query Translation
+| Title | Venue | Year | Paper Link | GitHub Project |
+| :--- | :--- | :--- | :--- | :--- |
+| To Enhance Graph-Based Retrieval-Augmented Generation (RAG) with Robust Retrieval Techniques | 2024 18th International Conference on Open Source  | 2024 | [Paper](https://doi.org/10.1109/ICOSST64562.2024.10871140) |  |
+| Enhancing LLM Generation with Knowledge Hypergraph for Evidence-Based Medicine | arXiv preprint arXiv:2503.16530 | 2025 | [Paper](https://arxiv.org/abs/2503.16530) |  |
+| Enhancing the Accuracy of Large Language Models in Biomedical Research through Knowledge Graph Integration: GenoQueryAI | Unknown | 2024 |  |  |
+| Combining LLMs and Knowledge Graphs to Reduce Hallucinations in Question Answering | arXiv preprint arXiv:2409.04181 | 2024 | [Paper](https://arxiv.org/abs/2409.04181) |  |
 
 ---
 
 ### 🤖 LLM-Assisted Query Formulation
+| Title | Venue | Year | Paper Link | GitHub Project |
+| :--- | :--- | :--- | :--- | :--- |
+| Towards Omni-RAG: Comprehensive Retrieval-Augmented Generation for Large Language Models in Medical Applications | Proceedings of the 63rd Annual Meeting of the Asso | 2025 | [Paper](https://aclanthology.org/2025.acl-long.742/) |  |
+| medIKAL: Integrating Knowledge Graphs as Assistants of LLMs for Enhanced Clinical Diagnosis on EMRs | Proceedings of the 31st International Conference o | 2025 | [Paper](https://aclanthology.org/2025.coling-main.624/) |  |
+| Leveraging LLM-Assisted Query Understanding for Live Retrieval-Augmented Generation | arXiv preprint arXiv:2506.21384 | 2025 | [Paper](https://arxiv.org/abs/2506.21384) |  |
+| LLM-augmented multi-agent cooperative framework for medical case retrieval in cardiology | Journal of King Saud University Computer and Infor | 2025 |  |  |
+| A retrieval-augmented knowledge mining method with deep thinking LLMs for biomedical research and clinical support | GigaScience | 2025 |  |  |
+| Investigations on using Evidence-Based GraphRag Pipeline using LLM Tailored for USMLE Style Questions | medRxiv | 2025 | [Paper](https://www.medrxiv.org/content/early/2025/05/05/2025.05.03.25325604) |  |
+| Biomedical knowledge graph-optimized prompt generation for large language models | arXiv preprint arXiv:2311.17330 | 2024 | [Paper](https://arxiv.org/abs/2311.17330) |  |
+| Assessing biomedical knowledge robustness in large language models by query-efficient sampling attacks | arXiv preprint arXiv:2402.10527 | 2024 | [Paper](https://arxiv.org/abs/2402.10527) |  |
+| Knowledge-aware query expansion with large language models for textual and relational retrieval | arXiv preprint arXiv:2410.13765 | 2024 | [Paper](https://arxiv.org/abs/2410.13765) |  |
+| Learning to Plan for Retrieval-Augmented Large Language Models from Knowledge Graphs | Findings of the Association for Computational Ling | 2024 | [Paper](https://aclanthology.org/2024.findings-emnlp.459/) |  |
+| GraphSearch: An Agentic Deep Searching Workflow for Graph Retrieval-Augmented Generation | arXiv preprint arXiv:2509.22009 | 2025 | [Paper](https://arxiv.org/abs/2509.22009) |  |
+| DO-RAG: A Domain-Specific QA Framework Using Knowledge Graph-Enhanced Retrieval-Augmented Generation | arXiv preprint arXiv:2505.17058 | 2025 | [Paper](https://arxiv.org/abs/2505.17058) |  |
+| Right Answer at the Right Time-Temporal Retrieval-Augmented Generation via Graph Summarization | arXiv preprint arXiv:2510.16715 | 2025 | [Paper](https://arxiv.org/abs/2510.16715) |  |
+| Beyond Chunks and Graphs: Retrieval-Augmented Generation through Triplet-Driven Thinking | arXiv preprint arXiv:2508.02435 | 2025 | [Paper](https://arxiv.org/abs/2508.02435) |  |
+| KGARevion: An AI Agent for Knowledge-Intensive Biomedical QA | arXiv preprint arXiv:2410.04660 | 2025 | [Paper](https://arxiv.org/abs/2410.04660) |  |
+| TriMediQ: A Triplet-Structured Approach for Interactive Medical Question Answering | arXiv preprint arXiv:2510.03536 | 2025 | [Paper](https://arxiv.org/abs/2510.03536) |  |
+| R2GenKG: Hierarchical Multi-modal Knowledge Graph for LLM-based Radiology Report Generation | arXiv preprint arXiv:2508.03426 | 2025 | [Paper](https://arxiv.org/abs/2508.03426) |  |
+| KGRAG-Ex: Explainable Retrieval-Augmented Generation with Knowledge Graph-based Perturbations | arXiv preprint arXiv:2507.08443 | 2025 | [Paper](https://arxiv.org/abs/2507.08443) |  |
+| MedKGEval: A Knowledge Graph-Based Multi-Turn Evaluation Framework for Open-Ended Patient Interactions with Clinical LLMs | arXiv preprint arXiv:2510.12224 | 2025 | [Paper](https://arxiv.org/abs/2510.12224) |  |
+| Towards Omni-RAG: Comprehensive Retrieval-Augmented Generation for Large Language Models in Medical Applications | Proceedings of the 63rd Annual Meeting of the Asso | 2025 | [Paper](https://aclanthology.org/2025.acl-long.742/) |  |
+| medIKAL: Integrating Knowledge Graphs as Assistants of LLMs for Enhanced Clinical Diagnosis on EMRs | Proceedings of the 31st International Conference o | 2025 | [Paper](https://aclanthology.org/2025.coling-main.624/) |  |
+| Leveraging LLM-Assisted Query Understanding for Live Retrieval-Augmented Generation | arXiv preprint arXiv:2506.21384 | 2025 | [Paper](https://arxiv.org/abs/2506.21384) |  |
+| LLM-augmented multi-agent cooperative framework for medical case retrieval in cardiology | Journal of King Saud University Computer and Infor | 2025 |  |  |
+| A retrieval-augmented knowledge mining method with deep thinking LLMs for biomedical research and clinical support | GigaScience | 2025 |  |  |
+| Investigations on using Evidence-Based GraphRag Pipeline using LLM Tailored for USMLE Style Questions | medRxiv | 2025 | [Paper](https://www.medrxiv.org/content/early/2025/05/05/2025.05.03.25325604) |  |
+| Biomedical knowledge graph-optimized prompt generation for large language models | arXiv preprint arXiv:2311.17330 | 2024 | [Paper](https://arxiv.org/abs/2311.17330) |  |
+| Assessing biomedical knowledge robustness in large language models by query-efficient sampling attacks | arXiv preprint arXiv:2402.10527 | 2024 | [Paper](https://arxiv.org/abs/2402.10527) |  |
+| Knowledge-aware query expansion with large language models for textual and relational retrieval | arXiv preprint arXiv:2410.13765 | 2024 | [Paper](https://arxiv.org/abs/2410.13765) |  |
+| Learning to Plan for Retrieval-Augmented Large Language Models from Knowledge Graphs | Findings of the Association for Computational Ling | 2024 | [Paper](https://aclanthology.org/2024.findings-emnlp.459/) |  |
+| GraphSearch: An Agentic Deep Searching Workflow for Graph Retrieval-Augmented Generation | arXiv preprint arXiv:2509.22009 | 2025 | [Paper](https://arxiv.org/abs/2509.22009) |  |
+| DO-RAG: A Domain-Specific QA Framework Using Knowledge Graph-Enhanced Retrieval-Augmented Generation | arXiv preprint arXiv:2505.17058 | 2025 | [Paper](https://arxiv.org/abs/2505.17058) |  |
+| Right Answer at the Right Time-Temporal Retrieval-Augmented Generation via Graph Summarization | arXiv preprint arXiv:2510.16715 | 2025 | [Paper](https://arxiv.org/abs/2510.16715) |  |
+| Beyond Chunks and Graphs: Retrieval-Augmented Generation through Triplet-Driven Thinking | arXiv preprint arXiv:2508.02435 | 2025 | [Paper](https://arxiv.org/abs/2508.02435) |  |
+| KGARevion: An AI Agent for Knowledge-Intensive Biomedical QA | arXiv preprint arXiv:2410.04660 | 2025 | [Paper](https://arxiv.org/abs/2410.04660) |  |
+| TriMediQ: A Triplet-Structured Approach for Interactive Medical Question Answering | arXiv preprint arXiv:2510.03536 | 2025 | [Paper](https://arxiv.org/abs/2510.03536) |  |
+| KGRAG-Ex: Explainable Retrieval-Augmented Generation with Knowledge Graph-based Perturbations | arXiv preprint arXiv:2507.08443 | 2025 | [Paper](https://arxiv.org/abs/2507.08443) |  |
+| MedKGEval: A Knowledge Graph-Based Multi-Turn Evaluation Framework for Open-Ended Patient Interactions with Clinical LLMs | arXiv preprint arXiv:2510.12224 | 2025 | [Paper](https://arxiv.org/abs/2510.12224) |  |
+| Reasoning-Enhanced Healthcare Predictions with Knowledge Graph Community Retrieval | arXiv preprint arXiv:2410.04585 | 2025 | [Paper](https://arxiv.org/abs/2410.04585) |  |
+| MedCoT-RAG: Causal Chain-of-Thought RAG for Medical Question Answering | arXiv preprint arXiv:2508.15849 | 2025 | [Paper](https://arxiv.org/abs/2508.15849) |  |
+| Ontology-Guided Query Expansion for Biomedical Document Retrieval using Large Language Models | arXiv preprint arXiv:2508.11784 | 2025 | [Paper](https://arxiv.org/abs/2508.11784) |  |
+| An Empirical Evaluation of Prompting Strategies for Large Language Models in Zero-Shot Clinical Natural Language Processing | arXiv preprint arXiv:2309.08008 | 2023 | [Paper](https://arxiv.org/abs/2309.08008) |  |
 
 ---
 
