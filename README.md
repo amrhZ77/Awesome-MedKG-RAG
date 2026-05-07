@@ -166,7 +166,7 @@ RAG systems. In this paper, we conduct a survey of KG-based RAG applications in 
 
 
 ### 📚 Existing Medical Ontologies
-| **Name** | **Statistics and Description** | **Data Source Type** | **Link** |
+| **Name** | **Statistics and Description** | **Data Source Type** | **KG Link(s)** |
 |---|---|---|---|
 | UMLS + QuickUMLS | Maps text to standard UMLS concepts with semantic typing | Biomedical Ontology | [[Link 1](https://doi.org/10.1093/nar/gkh061), [Link 2](http://medir2016.imag.fr/data/MEDIR_2016_paper_16.pdf)]|
 | UMLS API + GPT | Few-shot learning in clinical IE tasks | Biomedical Ontology | [[Link 1](https://aclanthology.org/2024.bionlp-1.24/), [Link 2](https://arxiv.org/abs/2511.12817)] |
@@ -192,7 +192,7 @@ RAG systems. In this paper, we conduct a survey of KG-based RAG applications in 
 
 ### 📰 Constructed from Medical Literature
 
-| **Example KG / System** | **Remarks** | **Data Source Type** | **Link** |
+| **Example KG / System** | **Remarks** | **Data Source Type** | **KG Link(s)** |
 | :--- | :--- | :--- | :--- |
 | RadGraph | Entity-relation extraction for radiology domains | Radiology Reports | [[Link 1](https://arxiv.org/abs/2106.14463), [Link 2](https://arxiv.org/abs/2408.14397), [Link 3](https://arxiv.org/abs/2410.04749), [Link 4](https://arxiv.org/abs/2406.15045), [Link 5](https://doi.org/10.18653/v1/2024.findings-acl.765)] |
 | NetMe 2.0 | NLP pipeline extracts BKGs from PDFs | PubMed Central | [[Link 1](https://doi.org/10.1093/bioinformatics/btae194)] |
@@ -210,7 +210,7 @@ RAG systems. In this paper, we conduct a survey of KG-based RAG applications in 
 
 ### 🏥 Constructed from EHRs (Electronic Health Records)
 
-| **Example KG / System** | **Remarks** | **Data Source Type** | **Link** |
+| **Example KG / System** | **Remarks** | **Data Source Type** | **KG Link(s)** |
 | :--- | :--- | :--- | :--- |
 | Vanderbilt EHR KG | Large-scale graph constructed from real-world clinical records | Clinical Notes (large-scale) | [[Link](https://pubmed.ncbi.nlm.nih.gov/38968598/)] |
 | Diabetes EHR KG | Structured diabetes-specific KG | Clinical Records + Surveys | [[Link](https://doi.org/10.1109/BigData62323.2024.10825608)] |
@@ -270,7 +270,7 @@ RAG systems. In this paper, we conduct a survey of KG-based RAG applications in 
 
 
 ### 🌐 Broad-Domain KGs
-| **Name**         | **Statistics and Description**                                                                                  | **Modalities**   | **Link**                                                                                             |
+| **Name**         | **Statistics and Description**                                                                                  | **Modalities**   | **Link(s)**                                                                                             |
 |------------------|------------------------------------------------------------------------------------------------------------------|------------------|-----------------------------------------------------------------------------------------------------|
 | VQA              | 400K QA pairs with images for visual question-answering tasks.                                                 | Image, Text      | [VQA](https://visualqa.org/)                                                                        |
 | PAQ              | 65M text-based QA pairs; a large-scale dataset for open-domain QA tasks.                                       | Text             | [PAQ](https://github.com/facebookresearch/PAQ)                                                      |
