@@ -16,8 +16,8 @@ This repo is an actively updated list of papers, projects, datasets, and resourc
 
 ## 📑 List of Contents
 - [🤔 What is This Survey About?](#-what-is-this-survey-about)
-- [📝 Abstract](#-Abstract)
-- [🌿 Taxonomy of Recent Advances and Enhancements](#-Taxonomy-of-Recent-Advances-and-Enhancements)
+- [📝 Abstract](#-abstract)
+- [🌿 Taxonomy of Recent Advances in MedKG-RAG](#-taxonomy-of-recent-advances)
 - [⚙ Taxonomy of Application Domains](#-Taxonomy-of-application-domains)
 - [**Latest Papers**](#latest-papers)
   - [Year 2026](#year-2026)
@@ -58,25 +58,20 @@ This repo is an actively updated list of papers, projects, datasets, and resourc
 - [🔗 Citations](#-citations)
 - [📧 Contact](#-contact)
 ---
-## 🤔 What is This Survey About?
-**MedKG-RAG** integrates structured **🕸️ knowledge graphs (KGs)** with **🔍 Retrieval-Augmented Generation (RAG)** pipelines to ground **🤖 large language models (LLMs)** in external medical knowledge. This approach mitigates **hallucination ⛅**, enables **multi-hop reasoning 🔄** over interconnected medical concepts, and improves **interpretability 👁️** and semantic controllability — capabilities that are critical in high-stakes **clinical domains 🩺**. 
-<img width="1300" height="580" alt="image" src="https://github.com/user-attachments/assets/7a1104a4-d62c-4303-a63b-5c3c068d4ee7" />
 
-[High-resolution PDF version](Figures/Overall MedKG-RAG)
+## 🤔 What is This Survey About?
+**MedKG-RAG** integrates structured **🕸️ knowledge graphs (KGs)** with **🔍 Retrieval-Augmented Generation (RAG)** pipelines to ground **🤖 large language models (LLMs)** in external medical knowledge. This approach mitigates **hallucination ⛅**, enables **multi-hop reasoning 🔄** over interconnected medical concepts, and improves **interpretability 👁️** and semantic controllability — capabilities that are critical in high-stakes **clinical domains 🩺**.
+
+![MedKG-RAG Overview](Figures/medkg-rag-overall.png)
 
 ---
 
 ## 📝 Abstract
-Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grounding large language models (LLMs) in external knowledge to mitigate hal-
-lucination and improve the traceability of generated outputs. More recently, the integration of knowledge graphs (KGs) into RAG pipelines has been proposed to
-enable structured retrieval, multi-hop reasoning, and improved semantic controllability over interconnected concepts. These capabilities are particularly valuable in
-high-stakes domains such as healthcare and medicine, where interpretability and semantic consistency are essential. Despite rapid methodological advances, the
-existing literature lacks a principled, hierarchical synthesis of the systemic limitations that constrain the reliability, scalability, and deployability of KG-augmented
-RAG systems. In this paper, we conduct a survey of KG-based RAG applications in healthcare and medicine
+Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grounding large language models (LLMs) in external knowledge to mitigate hallucination and improve the traceability of generated outputs. More recently, the integration of knowledge graphs (KGs) into RAG pipelines has been proposed to enable multi-hop relational reasoning, semantic controllability, and traceable inference. These capabilities are particularly valuable in high-stakes medical decision-making, where interpretability and semantic consistency are essential. Despite rapid methodological advances, the existing literature lacks a unifying framework that systematically characterizes both the architectural landscape and the fundamental limitations impeding real-world clinical deployment. In this survey, we present MedKG-RAG, the first comprehensive taxonomy and critical synthesis of KG-augmented RAG systems in healthcare and medicine.
 
 ---
 
-## 🌿 Taxonomy of Recent Advances and Enhancements
+## 🌿 Taxonomy of Recent Advances in MedKG-RAG
 <img width="628" height="499" alt="image" src="https://github.com/user-attachments/assets/dc8f418a-8aac-4fab-936b-95bb894138f2" />
 
 ---
