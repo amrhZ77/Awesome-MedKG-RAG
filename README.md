@@ -59,7 +59,7 @@ This repo is an actively updated list of papers, projects, datasets, and resourc
 - [📧 Contact](#-contact)
 ---
 ## 🤔 What is This Survey About?
-**MedKG-RAG** integrates structured **🕸️ knowledge graphs (KGs)** with **🔍 Retrieval-Augmented Generation (RAG)** pipelines to ground **🤖 large language models (LLMs)** in external medical knowledge. This approach mitigates **⛅ hallucination**, enables **🔄 multi-hop reasoning** over interconnected medical concepts, and improves **👁️interpretability** and semantic controllability — capabilities that are critical in high-stakes **🩺 clinical domains**. 
+**MedKG-RAG** integrates structured **🕸️ knowledge graphs (KGs)** with **🔍 Retrieval-Augmented Generation (RAG)** pipelines to ground **🤖 large language models (LLMs)** in external medical knowledge. This approach mitigates **hallucination ⛅**, enables **multi-hop reasoning 🔄** over interconnected medical concepts, and improves **interpretability 👁️** and semantic controllability — capabilities that are critical in high-stakes **clinical domains 🩺**. 
 <img width="1300" height="580" alt="image" src="https://github.com/user-attachments/assets/7a1104a4-d62c-4303-a63b-5c3c068d4ee7" />
 
 ---
