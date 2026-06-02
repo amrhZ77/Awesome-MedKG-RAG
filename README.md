@@ -17,7 +17,7 @@ This repo is an actively updated list of papers, projects, datasets, and resourc
 ## 📑 List of Contents
 - [🤔 What is This Survey About?](#-what-is-this-survey-about)
 - [📝 Abstract](#-abstract)
-- [🌿 Taxonomy of Recent Advances in MedKG-RAG](#-taxonomy-of-recent-advances)
+- [🌿 Taxonomy of Recent Advances in MedKG-RAG](#-taxonomy-of-recent-advances-in-medkg-rag)
 - [⚙ Taxonomy of Application Domains](#-Taxonomy-of-application-domains)
 - [**Latest Papers**](#latest-papers)
   - [Year 2026](#year-2026)
@@ -72,31 +72,30 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 ---
 
 ## 🌿 Taxonomy of Recent Advances in MedKG-RAG
-<img width="628" height="499" alt="image" src="https://github.com/user-attachments/assets/dc8f418a-8aac-4fab-936b-95bb894138f2" />
-
----
-
-## ⚙ Taxonomy of Application Domains
-<img width="830" height="317" alt="image" src="https://github.com/user-attachments/assets/f5bae4ca-b158-458b-9722-55b37f5a22ee" />
+![MedKG-RAG Taxonomy](Figures/taxonomy.png)
 
 ---
 
 ## Latest Papers
 
 ## Year 2026 
-
-1. ![](https://img.shields.io/badge/date-2026.03-red) [Scientific Reports 2026] **RAG-based architectures for drug side effect retrieval using compact LLMs** [[paper]](https://www.nature.com/articles/s41598-026-41495-2) [[Github]](https://github.com/apicurius/RAG-based-Architectures-for-Drug-Side-Effect-Retrieval-using-compact-LLMs)
-2. ![](https://img.shields.io/badge/date-2026.03-red) [arxiv 2026] **From Evidence-Based Medicine to Knowledge Graph: Retrieval-Augmented Generation for Sports Rehabilitation and a Domain Benchmark** [[paper]](https://arxiv.org/abs/2601.00216)
-3. ![](https://img.shields.io/badge/date-2026.02-red) [Information MDPI 2026] **Co-MedGraphRAG: A Collaborative Large–Small Model Medical Question-Answering Framework Enhanced by Knowledge Graph Reasoning** [[paper]](https://www.mdpi.com/2078-2489/17/3/247)
-4. ![](https://img.shields.io/badge/date-2026.01-red) [arxiv 2026] **Clinical Knowledge Graph Construction and Evaluation with Multi-LLMs via Retrieval-Augmented Generation** [[paper]](https://arxiv.org/abs/2601.01844)
-5. ![](https://img.shields.io/badge/date-2026.01-red) [arxiv 2026] **Domain-Specific Knowledge Graphs in RAG-Enhanced Healthcare LLMs** [[paper]](https://arxiv.org/abs/2601.15429)
-6. ![](https://img.shields.io/badge/date-2026.03-red) [arXiv, 2026] **Linking Knowledge to Care: Knowledge Graph-Augmented Medical Follow-Up Question Generation (KG-Followup)** [[paper]](https://arxiv.org/abs/2603.01252)
-7. ![](https://img.shields.io/badge/date-2026.01-red) [PReMI 2025 (Published 2026)] **MED-KG-LLM: A Modular Pipeline for Knowledge Graph–Augmented Medical Question Answering on Clinical Data** [[paper]](https://link.springer.com/chapter/10.1007/978-3-032-18480-1_44)
-8. ![](https://img.shields.io/badge/date-2026.01-red) [JMIR 2026] **GraphRAG-Enabled Local Large Language Model for Gestational Diabetes Mellitus: Development of a Proof-of-Concept** [[Paper]](https://diabetes.jmir.org/2026/1/e76454)
-9. ![](https://img.shields.io/badge/date-2026.01-red) [medRxiv 2026] **Scaling Biomedical Knowledge Graph Retrieval for Interpretable Reasoning: Applications to Clinical Diagnosis Prediction** [[Paper]](https://www.medrxiv.org/content/10.64898/2026.01.12.26343957.full)
-10. ![](https://img.shields.io/badge/date-2026.03-red) [PeerJ Computer Science 2026] **KGLMQA: Enhancing Medical Visual Question Answering with Knowledge Graphs and LLMs** [[Paper]](https://peerj.com/articles/cs-3679/)
-11. ![](https://img.shields.io/badge/date-2026.01-red)  [Frontiers in Public Health 2026] **Application of Knowledge Graphs in Rare Disease Research** [[Paper]](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1757612/full)
-12. ![](https://img.shields.io/badge/date-2026.01-red) [ICLR 2026] **Enhancing Medical KG Retrieval Based on Semantic Consistency and Information Bottleneck** [[Paper]](https://openreview.net/forum?id=0XP33CRtQF)
+1. ![](https://img.shields.io/badge/date-2026.05-red) [arxiv 2026] **GraphRAG on Consumer Hardware: Benchmarking Local LLMs for Healthcare EHR Schema Retrieval** [[paper]](https://arxiv.org/abs/2605.20815)
+2. ![](https://img.shields.io/badge/date-2026.04-red) [ACL 2026] **MegaRAG: Multimodal Knowledge Graph-Based Retrieval Augmented Generation** [[paper]](https://arxiv.org/abs/2512.20626) [[Github]](https://github.com/AI-Application-and-Integration-Lab/MegaRAG)
+3. ![](https://img.shields.io/badge/date-2026.04-red) [arxiv 2026] **Enhancing LLM Medical Coding with Structured External Knowledge** [[paper]](https://arxiv.org/abs/2605.27377)
+4. ![](https://img.shields.io/badge/date-2026.04-red) [arxiv 2026] **EHRAG: Bridging Semantic Gaps in Lightweight GraphRAG via Hybrid Hypergraph Construction and Retrieval** [[paper]](https://arxiv.org/abs/2604.17458)
+5. ![](https://img.shields.io/badge/date-2026.03-red) [Scientific Reports 2026] **RAG-based architectures for drug side effect retrieval using compact LLMs** [[paper]](https://www.nature.com/articles/s41598-026-41495-2) [[Github]](https://github.com/apicurius/RAG-based-Architectures-for-Drug-Side-Effect-Retrieval-using-compact-LLMs)
+6. ![](https://img.shields.io/badge/date-2026.03-red) [arxiv 2026] **From Evidence-Based Medicine to Knowledge Graph: Retrieval-Augmented Generation for Sports Rehabilitation and a Domain Benchmark** [[paper]](https://arxiv.org/abs/2601.00216)
+7. ![](https://img.shields.io/badge/date-2026.02-red) [Information MDPI 2026] **Co-MedGraphRAG: A Collaborative Large–Small Model Medical Question-Answering Framework Enhanced by Knowledge Graph Reasoning** [[paper]](https://www.mdpi.com/2078-2489/17/3/247)
+8. ![](https://img.shields.io/badge/date-2026.02-red) [Artificial Intelligence in Medicine 2026] **MedSumGraph: enhancing GraphRAG for medical QA with summarization and optimized prompts** [[paper]](https://www.sciencedirect.com/science/article/pii/S0933365725002465)
+9. ![](https://img.shields.io/badge/date-2026.01-red) [arxiv 2026] **Clinical Knowledge Graph Construction and Evaluation with Multi-LLMs via Retrieval-Augmented Generation** [[paper]](https://arxiv.org/abs/2601.01844)
+10. ![](https://img.shields.io/badge/date-2026.01-red) [arxiv 2026] **Domain-Specific Knowledge Graphs in RAG-Enhanced Healthcare LLMs** [[paper]](https://arxiv.org/abs/2601.15429)
+11. ![](https://img.shields.io/badge/date-2026.03-red) [arXiv, 2026] **Linking Knowledge to Care: Knowledge Graph-Augmented Medical Follow-Up Question Generation (KG-Followup)** [[paper]](https://arxiv.org/abs/2603.01252)
+12. ![](https://img.shields.io/badge/date-2026.01-red) [PReMI 2025 (Published 2026)] **MED-KG-LLM: A Modular Pipeline for Knowledge Graph–Augmented Medical Question Answering on Clinical Data** [[paper]](https://link.springer.com/chapter/10.1007/978-3-032-18480-1_44)
+13. ![](https://img.shields.io/badge/date-2026.01-red) [JMIR 2026] **GraphRAG-Enabled Local Large Language Model for Gestational Diabetes Mellitus: Development of a Proof-of-Concept** [[Paper]](https://diabetes.jmir.org/2026/1/e76454)
+14. ![](https://img.shields.io/badge/date-2026.01-red) [medRxiv 2026] **Scaling Biomedical Knowledge Graph Retrieval for Interpretable Reasoning: Applications to Clinical Diagnosis Prediction** [[Paper]](https://www.medrxiv.org/content/10.64898/2026.01.12.26343957.full)
+15. ![](https://img.shields.io/badge/date-2026.03-red) [PeerJ Computer Science 2026] **KGLMQA: Enhancing Medical Visual Question Answering with Knowledge Graphs and LLMs** [[Paper]](https://peerj.com/articles/cs-3679/)
+16. ![](https://img.shields.io/badge/date-2026.01-red)  [Frontiers in Public Health 2026] **Application of Knowledge Graphs in Rare Disease Research** [[Paper]](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1757612/full)
+17. ![](https://img.shields.io/badge/date-2026.01-red) [ICLR 2026] **Enhancing Medical KG Retrieval Based on Semantic Consistency and Information Bottleneck** [[Paper]](https://openreview.net/forum?id=0XP33CRtQF)
 
 
 ## **Year 2025**
@@ -587,9 +586,11 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 
 ---
 
+## ⚙ Taxonomy of Application Domains
+<img width="830" height="317" alt="image" src="https://github.com/user-attachments/assets/f5bae4ca-b158-458b-9722-55b37f5a22ee" />
 
 
-
+---
 
 
 If you find our paper and repository helpful, please cite:
