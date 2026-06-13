@@ -254,32 +254,33 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 ## KG Scope
 
 ### 🎯 Focused-Domain KGs
-| **Name**         | **Statistics and Description**                                                                                  | **Modalities**   | **Link**                                                                                             |
-|------------------|------------------------------------------------------------------------------------------------------------------|------------------|-----------------------------------------------------------------------------------------------------|
-| Fashion-IQ       | 77,684 images across three categories; evaluated with Recall@10 and Recall@50 metrics.                         | Image, Text      | [Fashion-IQ](https://github.com/XiaoxiaoGuo/fashion-iq)                                             |
-| FashionGen       | 260.5K image–text pairs of fashion images and item descriptions.                                               | Image, Text      | [FashionGen](https://www.elementai.com/datasets/fashiongen)                                         |
-| VITON-HD         | 83K images for virtual try-on; high-resolution clothing items dataset.                                         | Image, Text      | [VITON-HD](https://github.com/shadow2496/VITON-HD)                                                  |
-| Fashionpedia     | 48,000 fashion images annotated with segmentation masks and fine-grained attributes.                           | Image, Text      | [Fashionpedia](https://fashionpedia.ai/)                                                            |
-| DeepFashion      | Approximately 800K diverse fashion images for pseudo triplet generation.                                       | Image, Text      | [DeepFashion](https://github.com/zalandoresearch/fashion-mnist)                                     |
+| Title | Venue | Year | Paper Link | GitHub Project |
+| :--- | :--- | :--- | :--- | :--- |
+|   Enhancing rag with domain-specific knowledge graphs for accurate medical data retrieval       | IEEE International Conference on Information Reuse and In- tegration and Data Science | 2025 | [Paper](https://ieeexplore.ieee.org/document/11153201)                                             | -- |
+|ChatASD: A dialogue framework for LLMs enhanced by autism knowledge graph retrieval  | Proceedings of the 15th ACM International Conference on Bioinformatics, Computational Biology and Health Informatics| 2024 | [Paper](https://dl.acm.org/doi/abs/10.1145/3698587.3701538)                                             | -- |
+|  Knowledge graph for traditional Chinese medicine diagnosis and treatment of diabetic retinopathy: design, construction, and applications  | International Journal of Ophthalmology | 2025  |[Paper]( https://pmc.ncbi.nlm.nih.gov/articles/PMC12554528/  )  | --  |
+|  Research on a traditional Chinese medicine case-based question-answering system integrating large language models and knowledge graphs  | Frontiers in Medicine  |  2025 | [Paper](  https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2024.1512329/full )  | [Github](https://github.com/Icheo/TCM-KG-LLM-QASystem)  |
+|  Using LLMs and ontologies to extract causal relationships from medical abstracts  |  Procedia Computer Science | 2024  | [Paper]( https://www.sciencedirect.com/science/article/pii/S1877050924030205  )  | --  |
+|  Domain-Specific Retrieval-Augmented Generation Using Vector Stores, Knowledge Graphs, and Tensor Factorization  | International Conference on Machine Learning and Applications (ICMLA)  |  2024 | [Paper](  https://ieeexplore.ieee.org/abstract/document/10903241 )  | --  |
+|  Graph-augmented llms for personalized health insights: A case study in sleep analysis  |   IEEE 20th International Conference on Body Sensor Networks (BSN) |  2024 | [Paper]( https://ieeexplore.ieee.org/abstract/document/10780466  )  | --  |
+|  ReGraM: Region-First Knowledge Graph Reasoning for Medical Question Answering  | arXiv preprint  |  2026 | [Paper](  https://arxiv.org/pdf/2601.09280 )  | --  |  
+|  Graph Neural Networks for Quantifying Compatibility Mechanisms in Traditional Chinese Medicine  |arXiv preprint  |  2024 | [Paper](   )  | [Github](https://github.com/ZENGJingqi/GraphAI-for-TCM)  |  
 
 ---
-
+ 
 
 ### 🌐 Broad-Domain KGs
-| **Name**         | **Statistics and Description**                                                                                  | **Modalities**   | **Link(s)**                                                                                             |
-|------------------|------------------------------------------------------------------------------------------------------------------|------------------|-----------------------------------------------------------------------------------------------------|
-| VQA              | 400K QA pairs with images for visual question-answering tasks.                                                 | Image, Text      | [VQA](https://visualqa.org/)                                                                        |
-| PAQ              | 65M text-based QA pairs; a large-scale dataset for open-domain QA tasks.                                       | Text             | [PAQ](https://github.com/facebookresearch/PAQ)                                                      |
-| ELI5             | 270K complex questions augmented with web pages and images; designed for long-form QA tasks.                   | Text             | [ELI5](https://facebookresearch.github.io/ELI5/)                                                    |
-| OK-VQA           | 14K questions requiring external knowledge for visual question answering tasks.                                | Image, Text      | [OK-VQA](https://okvqa.allenai.org/)                                                                |
-| WebQA            | 46K queries requiring reasoning across text and images; multimodal QA dataset.                                 | Text, Image      | [WebQA](https://webqna.github.io/)                                                                  |
-| Infoseek         | Fine-grained visual knowledge retrieval using a Wikipedia-based knowledge base (~6M passages).                 | Image, Text      | [Infoseek](https://open-vision-language.github.io/infoseek/)                                        |
-| ClueWeb22        | 10 billion web pages organized into subsets; a large-scale web corpus for retrieval tasks.                     | Text             | [ClueWeb22](https://lemurproject.org/clueweb22/)                                                    |
-| MOCHEG           | 15,601 claims annotated with truthfulness labels and accompanied by textual and image evidence.                | Text, Image      | [MOCHEG](https://github.com/VT-NLP/Mocheg)                                                          |
-| VQA v2           | 1.1M questions (augmented with VG-QA questions) for fine-tuning VQA models.                                    | Image, Text      | [VQA v2](https://visualqa.org/)                                                                     |    
-| A-OKVQA          | Benchmark for visual question answering using world knowledge; around 25K questions.                          | Image, Text      | [A-OKVQA](https://github.com/allenai/aokvqa)                                                               |
-| XL-HeadTags      | 415K news headline-article pairs spanning 20 languages across six diverse language families.                    | Text             | [XL-HeadTags](https://huggingface.co/datasets/faisaltareque/XL-HeadTags)                            |
-| SEED-Bench       | 19K multiple-choice questions with accurate human annotations across 12 evaluation dimensions.                 | Text             | [SEED-Bench](https://github.com/AILab-CVC/SEED-Bench)                                               |
+| Title | Venue | Year | Paper Link | GitHub Project |
+| :--- | :--- | :--- | :--- | :--- |
+| Petagraph: A large-scale unifying knowledge graph framework for integrating biomolecular and biomedical data  |  Nature | 2024 | [Paper](https://www.nature.com/articles/s41597-024-04070-w) |  [Github](https://github.com/TaylorResearchLab/Petagraph/tree/main) |
+| Biomedical knowledge graph-optimized prompt generation for large language models  | Oxford Bioinformatics  | 2024 | [Paper](https://academic.oup.com/bioinformatics/article-abstract/40/9/btae560/7759620) | [Github](https://github.com/BaranziniLab/KG_RAG) |
+| The scalable precision medicine open knowledge engine (SPOKE): a massive knowledge graph of biomedical information  |  Oxford Bioinformatics | 2023 | [Paper](https://academic.oup.com/bioinformatics/article/39/2/btad080/7033465) | -- |
+| Preliminary study on the construction of chinese medical knowledge graph  |   | 2020 | [Paper](https://www.mdpi.com/2078-2489/11/4/186) | -- |
+|  CARE-MI: Chinese Benchmark for Misinformation Evaluation in Maternity and Infant Care | NeurIPS  | 2023 | [Paper](https://proceedings.neurips.cc/paper_files/paper/2023/file/84062fe53d23e0791c6dbb456783e4a9-Paper-Datasets_and_Benchmarks.pdf) | [Github](https://github.com/Meetyou-AI-Lab/CARE-MI) |
+| HyKGE: A hypothesis knowledge graph enhanced RAG framework for accurate and reliable medical LLMs responses  |  Association for Computational Linguistics | 2025 | [Paper](https://aclanthology.org/2025.acl-long.580/) | [Github](https://github.com/Artessay/HyKGE) |
+|  MedSumGraph: enhancing GraphRAG for medical QA with summarization and optimized prompts | Artificial Intelligence in Medicine  | 2026 | [Paper](https://www.sciencedirect.com/science/article/pii/S0933365725002465) | -- |
+|  Bailicai: A Domain-Optimized Retrieval-Augmented Generation Framework for Medical Applications |  arXiv preprint | 2024 | [Paper](https://arxiv.org/abs/2407.21055) | -- |
+| HSE NLP team at MEDIQA-CORR 2024 task: In-prompt ensemble with entities and knowledge graph for medical error correction  | Proceedings of the 6th Clinical Natural Language Processing Workshop  | 2024 | [Paper](https://aclanthology.org/2024.clinicalnlp-1.47/) | -- |
 
 ---
 
