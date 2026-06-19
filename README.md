@@ -290,42 +290,42 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 ### Ontology-Based Hierarchical
 | Title | Venue | Year | Paper Link | GitHub Project |
 | :--- | :--- | :--- | :--- | :--- |
-| Structured reflective reasoning for precise medical knowledge graph retrieval augmented generation | Health Information Science and Systems | 2025 |  |  |
-| OG-RAG: ontology-grounded retrieval-augmented generation for large language models | Proceedings of the 2025 Conference on Empirical Me | 2025 |  |  |
-| Automated Construction of Medical Indicator Knowledge Graphs Using Retrieval Augmented Large Language Models | arXiv preprint arXiv:2511.13526 | 2025 | [Paper](https://arxiv.org/abs/2511.13526) |  |
-| Ontological Reasoning Mechanism for Medical Knowledge | Proceedings of the 2025 2nd International Conferen | 2025 |  |  |
-| Leveraging Graph-RAG for Enhanced Diagnostic and Treatment Strategies in Dentistry | 2024 8th International Conference on Information T | 2024 |  |  |
+| OG-RAG: ontology-grounded retrieval-augmented generation for large language models | Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing | 2025 | [Paper](https://aclanthology.org/2025.emnlp-main.1674/) | [Github](https://github.com/microsoft/ograg2) |
+| Automated Construction of Medical Indicator Knowledge Graphs Using Retrieval Augmented Large Language Models | arXiv preprint arXiv:2511.13526 | 2025 | [Paper](https://arxiv.org/abs/2511.13526) | -- |
+| Ontological Reasoning Mechanism for Medical Knowledge | Proceedings of the 2025 2nd International Conferen | 2025 | [Paper](https://dl.acm.org/doi/full/10.1145/3788112.3788136) | -- |
+| Leveraging Graph-RAG for Enhanced Diagnostic and Treatment Strategies in Dentistry |International Conference on Information Technology (InCIT)   | 2024 | [Paper](https://ieeexplore.ieee.org/abstract/document/10810521) | -- |
 ---
 
 ### Heterogeneous Multi-Modal
 | Title | Venue | Year | Paper Link | GitHub Project |
 | :--- | :--- | :--- | :--- | :--- |
-| MKGF: A multi-modal knowledge graph based RAG framework to enhance LVLMs for Medical visual question answering | Neurocomputing | 2025 | [Paper](https://www.sciencedirect.com/science/article/pii/S092523122500671X) |  |
-| BioMedKG: multimodal contrastive representation learning in augmented BioMedical knowledge graphs | Frontiers in Systems Biology | 2025 |  |  |
-| mKG-RAG: Multimodal Knowledge Graph-Enhanced RAG for Visual Question Answering | arXiv preprint arXiv:2508.05318 | 2025 | [Paper](https://arxiv.org/abs/2508.05318) |  |
-| Medical graph RAG: evidence-based medical large language model via graph retrieval-augmented generation | Proceedings of the 63rd Annual Meeting of the Association | 2025 |  |  |
-| Graph retrieval augmented large language models for facial phenotype associated rare genetic disease | NPJ digital medicine | 2025 |  |  |
-| Graph-Enhanced LLM Analysis of Multimodal Health Communities: A Computational Framework for Patient Discourse Understanding on TikTok | Proceedings of the 1st Workshop on Linguistic Anal | 2026 |  |  |
-| Building a knowledge graph to enable precision medicine | Scientific Data | 2023 |  |  |
+| MKGF: A multi-modal knowledge graph based RAG framework to enhance LVLMs for Medical visual question answering | Neurocomputing | 2025 | [Paper](https://www.sciencedirect.com/science/article/pii/S092523122500671X) | [Github](https://github.com/ehnal/MKGF) |
+| BioMedKG: multimodal contrastive representation learning in augmented BioMedical knowledge graphs | Frontiers in Systems Biology | 2025 | [Paper](https://www.frontiersin.org/journals/systems-biology/articles/10.3389/fsysb.2025.1651930/full) | [Github](https://github.com/HySonLab/BioMedKG) |
+| mKG-RAG: Multimodal Knowledge Graph-Enhanced RAG for Visual Question Answering | arXiv preprint arXiv:2508.05318 | 2025 | [Paper](https://arxiv.org/abs/2508.05318) |  [Github](https://github.com/xandery-geek/mKG-RAG)|
+| Medical graph RAG: evidence-based medical large language model via graph retrieval-augmented generation | Proceedings of the 63rd Annual Meeting of the Association | 2025 | [Paper](https://aclanthology.org/2025.acl-long.1381/) | [Github](https://github.com/ImprintLab/Medical-Graph-RAG) |
+| Graph retrieval augmented large language models for facial phenotype associated rare genetic disease | NPJ digital medicine | 2025 | [Paper](https://www.nature.com/articles/s41746-025-01955-x) | [Github](https://github.com/zhelishisongjie/Facial-Phenotype-RAG) |
+| Graph-Enhanced LLM Analysis of Multimodal Health Communities: A Computational Framework for Patient Discourse Understanding on TikTok | Proceedings of the 1st Workshop on Linguistic Anal | 2026 | [Paper](https://aclanthology.org/2026.healing-1.9/) | -- |
+
 ---
 
 ### Rule-Based Schema-Driven
 | Title | Venue | Year | Paper Link | GitHub Project |
 | :--- | :--- | :--- | :--- | :--- |
-| DR-RAG: Domain-Rule-based Retrieval-Augmented Generation for aviation digital model design | Advanced Engineering Informatics | 2025 |  |  |
-| Adaptive Knowledge Graphs Enhance Medical Question Answering: Bridging the Gap Between LLMs and Evolving Medical Knowledge | arXiv e-prints | 2025 |  |  |
-| A self-correcting Agentic Graph RAG for clinical decision support in hepatology | Frontiers in medicine | 2025 |  |  |
-| Automated Construction of Medical Indicator Knowledge Graphs Using Retrieval Augmented Large Language Models | arXiv preprint arXiv:2511.13526 | 2025 | [Paper](https://arxiv.org/abs/2511.13526) |  |
+| DR-RAG: Domain-Rule-based Retrieval-Augmented Generation for aviation digital model design | Advanced Engineering Informatics | 2025 | [Paper](https://www.sciencedirect.com/science/article/abs/pii/S1474034625005816) | -- |
+| Kgrag-ex: Explainable retrieval-augmented generation with knowledge graph-based perturbations | arXiv e-prints | 2025 | [Paper](https://link.springer.com/chapter/10.1007/978-981-95-5009-8_3) | [Github](https://github.com/george-balanos/KGRAG-Ex) |
+| Adaptive Knowledge Graphs Enhance Medical Question Answering: Bridging the Gap Between LLMs and Evolving Medical Knowledge | arXiv e-prints | 2025 | [Paper](https://arxiv.org/abs/2502.13010v1) | -- |
+| A self-correcting Agentic Graph RAG for clinical decision support in hepatology | Frontiers in medicine | 2025 | [Paper](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1716327/full) | -- |
+| Automated Construction of Medical Indicator Knowledge Graphs Using Retrieval Augmented Large Language Models | arXiv preprint arXiv:2511.13526 | 2025 | [Paper](https://arxiv.org/abs/2511.13526) | -- |
 ---
 
 ### Learned Embedding-Enhanced
 | Title | Venue | Year | Paper Link | GitHub Project |
 | :--- | :--- | :--- | :--- | :--- |
-| RAG-GNN: Integrating Retrieved Knowledge with Graph Neural Networks for Precision Medicine | arXiv preprint arXiv:2602.00586 | 2026 | [Paper](https://arxiv.org/abs/2602.00586) |  |
-| HyperGraphRAG: Retrieval-Augmented Generation via Hypergraph-Structured Knowledge Representation | arXiv preprint arXiv:2503.21322 | 2025 | [Paper](https://arxiv.org/abs/2503.21322) |  |
-| GFM-RAG: graph foundation model for retrieval augmented generation | arXiv preprint arXiv:2502.01113 | 2025 | [Paper](https://arxiv.org/abs/2502.01113) |  |
-| Construction of intelligent decision support systems through integration of retrieval-augmented generation and knowledge graphs | Scientific Reports | 2025 |  |  |
-| FuseLinker: Leveraging LLM’s pre-trained text embeddings and domain knowledge to enhance GNN-based link prediction on biomedical knowledge graphs | Journal of biomedical informatics | 2024 |  |  |
+| GFM-RAG: graph foundation model for retrieval augmented generation | arXiv preprint arXiv:2502.01113 | 2025 | [Paper](https://arxiv.org/abs/2502.01113) | [Github](https://rmanluo.github.io/gfm-rag/latest/) |
+| RAG-GNN: Integrating Retrieved Knowledge with Graph Neural Networks for Precision Medicine | arXiv preprint arXiv:2602.00586 | 2026 | [Paper](https://arxiv.org/abs/2602.00586) | [Github](https://github.com/HasiHays/RAG-GNN) |
+| HyperGraphRAG: Retrieval-Augmented Generation via Hypergraph-Structured Knowledge Representation | arXiv preprint arXiv:2503.21322 | 2025 | [Paper](https://arxiv.org/abs/2503.21322) | [Github](https://github.com/LHRLAB/HyperGraphRAG) |
+| Construction of intelligent decision support systems through integration of retrieval-augmented generation and knowledge graphs | Scientific Reports | 2025 | [Paper](https://www.nature.com/articles/s41598-025-19257-3) | -- |
+| FuseLinker: Leveraging LLM’s pre-trained text embeddings and domain knowledge to enhance GNN-based link prediction on biomedical knowledge graphs | Journal of biomedical informatics | 2024 | [Paper](https://www.sciencedirect.com/science/article/pii/S1532046424001485) | [Github](https://github.com/YKXia0/FuseLinker) |
 ---
 
 
@@ -333,22 +333,22 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 ### Static KGs
 | Title | Venue | Year | Paper Link | GitHub Project |
 | :--- | :--- | :--- | :--- | :--- |
-| KG-Predict: A knowledge graph computational framework for drug repurposing | Journal of biomedical informatics | 2022 |  |  |
-| RAGCare-QA: A Benchmark Dataset for Evaluating Retrieval-Augmented Generation Pipelines in Theoretical Medical Knowledge | medRxiv | 2025 | [Paper](https://doi.org/10.1101/2025.08.15.25333718) |  |
-| K-paths: Reasoning over graph paths for drug repurposing and drug interaction prediction | Proceedings of the 31st ACM SIGKDD Conference on K | 2025 |  |  |
-| Real-time clinical analytics at scale: a platform built on large language models-powered knowledge graphs | JAMIA open | 2026 |  |  |
-| RAG-based architectures for drug side effect retrieval using compact LLMs | Scientific Reports | 2026 |  |  |
-| NaviPath: A Novel Knowledge Graph-Based RAG Framework for Medical QA | 2025 IEEE International Conference on Bioinformat... | 2025 |  |  |
-| AI-powered TargetMap: Enabling system-level target discovery through full-path reasoning on a unified knowledge graph | Iscience | 2026 |  |  |
+| KG-Predict: A knowledge graph computational framework for drug repurposing | Journal of biomedical informatics | 2022 | [Paper](https://www.sciencedirect.com/science/article/pii/S1532046422001496) | [Codes](http://nlp.case.edu/public/data/GPKG-Predict/) |
+| RAGCare-QA: A Benchmark Dataset for Evaluating Retrieval-Augmented Generation Pipelines in Theoretical Medical Knowledge | medRxiv | 2025 | [Paper](https://doi.org/10.1101/2025.08.15.25333718) | [HuggingFace](https://huggingface.co/datasets/ChatMED-Project/RAGCare-QA) |
+| K-paths: Reasoning over graph paths for drug repurposing and drug interaction prediction | Proceedings of the 31st ACM SIGKDD Conference on K | 2025 | [Paper](https://dl.acm.org/doi/10.1145/3711896.3737011) | [Github](https://github.com/rsinghlab/K-Paths) |
+| Real-time clinical analytics at scale: a platform built on large language models-powered knowledge graphs | JAMIA open | 2026 | [Paper](https://academic.oup.com/jamiaopen/article/9/1/ooaf167/8415655?guestAccessKey=) | -- |
+| RAG-based architectures for drug side effect retrieval using compact LLMs | Scientific Reports | 2026 | [Paper](https://www.nature.com/articles/s41598-026-41495-2) | [Github](https://github.com/apicurius/RAG-based-Architectures-for-Drug-Side-Effect-Retrieval-using-compact-LLMs/tree/main) |
+| NaviPath: A Novel Knowledge Graph-Based RAG Framework for Medical QA | 2025 IEEE International Conference on Bioinformat... | 2025 | [Paper](https://ieeexplore.ieee.org/abstract/document/11356958) | -- |
+| AI-powered TargetMap: Enabling system-level target discovery through full-path reasoning on a unified knowledge graph | Iscience | 2026 | [Paper](https://www.cell.com/iscience/fulltext/S2589-0042(26)00562-6) | -- |
 ---
 ### Dynamically Updated KGs
 | Title | Venue | Year | Paper Link | GitHub Project |
 | :--- | :--- | :--- | :--- | :--- |
-| Towards Using Automatically Enhanced Knowledge Graphs to Aid Temporal Relation Extraction | Proceedings of the First Workshop on Patient-Oriented | 2024 |  |  |
-| RSA-KG: A Graph-Based Rag Enhanced AI Knowledge Graph for Recurrent Spontaneous Abortions Diagnosis and Clinical Decision Support | Med Research | 2025 |  |  |
-| Adaptive Knowledge Graphs Enhance Medical Question Answering: Bridging the Gap Between LLMs and Evolving Medical Knowledge | arXiv e-prints | 2025 |  |  |
-| Developing a GraphRAG-enabled local-LLM for Gestational Diabetes Mellitus | medRxiv | 2025 |  |  |
-| Dkg-llm: A framework for medical diagnosis and personalized treatment recommendations via dynamic knowledge graph and large language model integration | arXiv preprint arXiv:2508.06186 | 2025 | [Paper](https://arxiv.org/abs/2508.06186) |  |
+| Towards Using Automatically Enhanced Knowledge Graphs to Aid Temporal Relation Extraction | Proceedings of the First Workshop on Patient-Oriented | 2024 | [Paper](https://aclanthology.org/2024.cl4health-1.16/) | -- |
+| RSA-KG: A Graph-Based Rag Enhanced AI Knowledge Graph for Recurrent Spontaneous Abortions Diagnosis and Clinical Decision Support | Med Research | 2025 | [Paper](https://onlinelibrary.wiley.com/doi/full/10.1002/mdr2.70039) | [Github](https://github.com/tongshiyuan/RSA-KG) |
+| Adaptive Knowledge Graphs Enhance Medical Question Answering: Bridging the Gap Between LLMs and Evolving Medical Knowledge | arXiv e-prints | 2025 | [Paper](https://arxiv.org/html/2502.13010v1) | -- |
+| Developing a GraphRAG-enabled local-LLM for Gestational Diabetes Mellitus | medRxiv | 2025 | [Paper](https://www.medrxiv.org/content/10.1101/2025.04.28.25326568v1) | -- |
+| Dkg-llm: A framework for medical diagnosis and personalized treatment recommendations via dynamic knowledge graph and large language model integration | arXiv preprint arXiv:2508.06186 | 2025 | [Paper](https://arxiv.org/abs/2508.06186) | -- |
 
 ---
 
