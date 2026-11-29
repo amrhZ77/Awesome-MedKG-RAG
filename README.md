@@ -1,12 +1,12 @@
-# MedKG-RAG: A Comprehensive Survey of Knowledge Graph Retrieval-Augmented Generation in Medicine [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# From Triples to Treatments: A Comprehensive Survey and Taxonomy of Knowledge Graph Retrieval-Augmented Generation in Medicine [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![arXiv](https://img.shields.io/badge/arXiv-YourPaperID-B31B1B.svg?style=flat)](https://arxiv.org/abs/YourPaperID)
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)
 [![Read Our Survey](https://img.shields.io/badge/Read%20Our%20Survey-Paper-blue?logo=readthedocs)](PAPER_LINK_HERE)
-[![Star on GitHub](https://img.shields.io/github/stars/YOUR_USERNAME/Awesome-MedKG-RAG?style=social)](https://github.com/USERNAME/Awesome-MedKG-RAG)
+[![Star on GitHub](https://img.shields.io/github/stars/amrhZ77/Awesome-MedKG-RAG?style=social)](https://github.com/amrhZ77/Awesome-MedKG-RAG)
 
-This repo is an actively updated list of papers, projects, datasets, and resources from our paper [MedKG-RAG: Knowledge Graph Retrieval-Augmented Generation in Medicine — A Comprehensive Survey and Taxonomy](YOUR_PAPER_LINK_HERE) in medicine and healthcare
+This repo is an actively updated list of papers, projects, datasets, and resources from our paper [From Triples to Treatments: A Comprehensive Survey and Taxonomy of Knowledge Graph Retrieval-Augmented Generation in Medicine](YOUR_PAPER_LINK_HERE) in medicine and healthcare
 
 
 > [!TIP]
@@ -15,36 +15,37 @@ This repo is an actively updated list of papers, projects, datasets, and resourc
 > 📣 We will continuously update both the paper and this repository list. If you find any errors or any missing papers/projects, please don't hesitate to open issues or pull requests.
 
 ## 📑 List of Contents
-- [🤔 What is This Survey About?](#-what-is-this-survey-about)
-- [Abstract](#-abstract)
-- [Taxonomy of Recent Advances in MedKG-RAG](#-taxonomy-of-recent-advances-in-medkg-rag)
+- [What is This Survey About?](#what-is-this-survey-about)
+- [Abstract](#abstract)
+- [Taxonomy of Recent Advances in MedKG-RAG](#taxonomy-of-recent-advances-in-medkg-rag)
 - [Latest Papers](#latest-papers)
 - [Year 2026](#year-2026)
 - [Year 2025](#year-2025)
 - [Papers by Category](#papers-by-category)
-- [Source of the Medical KG](#source-of-the-medical-kg)
-  - [Existing Medical Ontologies](#existing-medical-ontologies)
-  - [Constructed from Medical Literature](#constructed-from-medical-literature)
-  - [Constructed from EHRs (Electronic Health Records)](#constructed-from-ehrs-electronic-health-records)
-  - [Hybrid Knowledge Graphs Integrating Multiple Data Sources](#hybrid-knowledge-graphs-integrating-multiple-data-sources)
+- [Knowledge Graph Characteristics in the Medical Domain](#knowledge-graph-characteristics-in-the-medical-domain)
+  - [Source of the Medical KG](#source-of-the-medical-kg)
+    - [Existing Medical Ontologies](#existing-medical-ontologies)
+    - [Constructed from Medical Literature](#constructed-from-medical-literature)
+    - [Built from Electronic Health Records (EHRs)](#built-from-electronic-health-records-ehrs)
+    - [Hybrid KGs](#hybrid-kgs)
 - [KG Scope](#kg-scope)
   - [Focused-Domain KGs](#focused-domain-kgs)
   - [Broad-Domain KGs](#broad-domain-kgs)
 - [KG Structure](#kg-structure)
-  - [Ontology-Based Hierarchical](#ontology-based-hierarchical)
-  - [Heterogeneous Multi-Modal](#heterogeneous-multi-modal)
-  - [Rule-Based Schema-Driven](#rule-based-schema-driven)
-  - [Learned Embedding-Enhanced](#learned-embedding-enhanced)
+  - [Ontology-Based Hierarchical Structures](#ontology-based-hierarchical-structures)
+  - [Heterogeneous Multi-Modal Structures](#heterogeneous-multi-modal-structures)
+  - [Rule-Based Schema-Driven Structures](#rule-based-schema-driven-structures)
+  - [Learned Embedding-Enhanced Structures](#learned-embedding-enhanced-structures)
 - [KG Dynamics](#kg-dynamics)
   - [Static KGs](#static-kgs)
   - [Dynamically Updated KGs](#dynamically-updated-kgs)
-- [Retrieval Strategies for Medical Knowledge Graphs](#retrieval-strategies-for-medical-knowledge-graphs)
-  - [Granularity](#granularity)
+- [Retrieval Strategies in MedKG-RAG Systems](#retrieval-strategies-in-medkg-rag-systems)
+  - [Retrieval Granularity](#retrieval-granularity)
     - [Node-Centric Level](#node-centric-level)
     - [Triple-Based Factual Level](#triple-based-factual-level)
-    - [Path-Based Retrieval for Relational and Causal Reasoning](#path-based-retrieval-for-relational-and-causal-reasoning)
-  - [Subgraph Retrieval for Holistic Contextualization](#subgraph-retrieval-for-holistic-contextualization)
-  - [Techniques](#techniques)
+    - [Path-Based Retrieval for Relational Level](#path-based-retrieval-for-relational-level)
+    - [Subgraph Retrieval for Holistic Contextualization](#subgraph-retrieval-for-holistic-contextualization)
+  - [Retrieval Techniques](#retrieval-techniques)
     - [Semantic Similarity on Graph Embeddings](#semantic-similarity-on-graph-embeddings)
     - [Graph Traversal Algorithms](#graph-traversal-algorithms)
     - [Adaptive Retrieval](#adaptive-retrieval)
@@ -100,19 +101,19 @@ This repo is an actively updated list of papers, projects, datasets, and resourc
     - [Where to Evaluate: Evaluation Settings](#where-to-evaluate-evaluation-settings)
 ---
 
-## 🤔 What is This Survey About?
-**MedKG-RAG** integrates structured **🕸️ knowledge graphs (KGs)** with **🔍 Retrieval-Augmented Generation (RAG)** pipelines to ground **🤖 large language models (LLMs)** in external medical knowledge. This approach mitigates **hallucination ⛅**, enables **multi-hop reasoning 🔄** over interconnected medical concepts, and improves **interpretability 👁️** and semantic controllability — capabilities that are critical in high-stakes **clinical domains 🩺**.
+## What is This Survey About?
+**MedKG-RAG** integrates structured **knowledge graphs (KGs)** with **Retrieval-Augmented Generation (RAG)** pipelines to ground **large language models (LLMs)** in external medical knowledge. This approach mitigates **hallucination**, enables **multi-hop reasoning** over interconnected medical concepts, and improves **interpretability** and semantic controllability — capabilities that are critical in high-stakes **clinical domains**.
 
-![MedKG-RAG Overview](Figures/medkg-rag-overall.png)
+![MedKG-RAG Overview](Figures/GeneralDiagram.jpg)
 
 ---
 
-## 📝 Abstract
+## Abstract
 Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grounding large language models (LLMs) in external knowledge to mitigate. More recently, the integration of knowledge graphs (KGs) into RAG pipelines has been proposed to enable multi-hop relational reasoning and traceable inference, which is particularly valuable in high-stakes medical decision-making. Despite rapid methodological advances, the existing literature lacks a unifying framework that systematically characterizes both the architectural landscape and the fundamental limitations impeding real-world clinical deployment. In this survey, we present MedKG-RAG, a structured taxonomy and critical synthesis of KG-augmented RAG systems in healthcare and medicine. We organize the literature along three primary axes: (i) Knowledge Graph Integration and Characteristics, encompassing graph provenance, structural scope, and temporal dynamics; (ii) Retrieval Strategies, covering granularity, query formulation paradigms, and retrieval algorithms; and (iii) Generation Integration, examining prompt-based augmentation, fine-tuning paradigms, and agentic architectures. We also identify and hierarchically map persistent research gaps across Knowledge Integration and Reasoning, Scalability and Performance, and Evaluation and Implementation, delineating forward-looking directions toward scalable, faithful, secure, and clinically deployable MedKG-RAG systems.
 
 ---
 
-## 🌿 Taxonomy of Recent Advances in MedKG-RAG
+## Taxonomy of Recent Advances in MedKG-RAG
 ![MedKG-RAG Taxonomy](Figures/taxonomy.png)
 
 ---
@@ -215,11 +216,14 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 
 ## Papers by Category
 
-## Source of the Medical KG
-<img width="712" height="382" alt="image" src="https://github.com/user-attachments/assets/0c73fb51-e675-44d1-8814-0ccc55f23d65" />
+## Knowledge Graph Characteristics in the Medical Domain
+---
+
+### Source of the Medical KG
+<img width="712" height="382" alt="image" src="Figures/KG-Construction.jpg" />
 
 
-### Existing Medical Ontologies
+#### Existing Medical Ontologies
 | **Name** | **Statistics and Description** | **Data Source Type** | **KG Link(s)** |
 |---|---|---|---|
 | UMLS + QuickUMLS | Maps text to standard UMLS concepts with semantic typing | Biomedical Ontology | [[Link 1](https://doi.org/10.1093/nar/gkh061), [Link 2](http://medir2016.imag.fr/data/MEDIR_2016_paper_16.pdf)]|
@@ -280,7 +284,7 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 
 ---
 
-### Constructed from Medical Literature
+#### Constructed from Medical Literature
 
 | **Example KG / System** | **Remarks** | **Data Source Type** | **KG Link(s)** |
 | :--- | :--- | :--- | :--- |
@@ -317,7 +321,7 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 
 ---
 
-### Constructed from EHRs (Electronic Health Records)
+#### Built from Electronic Health Records (EHRs)
 
 | **Example KG / System** | **Remarks** | **Data Source Type** | **KG Link(s)** |
 | :--- | :--- | :--- | :--- |
@@ -348,7 +352,7 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 
 
 ---
-### Hybrid Knowledge Graphs Integrating Multiple Data Sources
+#### Hybrid KGs
 
 | **Example KG / System** | **Remarks** | **Data Source Type** | **Link** |
 | :--- | :--- | :--- | :--- |
@@ -383,9 +387,9 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 
 ---
 
-## KG Scope
+### KG Scope
 
-### Focused-Domain KGs
+#### Focused-Domain KGs
 | Title | Venue | Year | Paper Link | GitHub Project |
 | :--- | :--- | :--- | :--- | :--- |
 |   Enhancing rag with domain-specific knowledge graphs for accurate medical data retrieval       | IEEE International Conference on Information Reuse and In- tegration and Data Science | 2025 | [Paper](https://ieeexplore.ieee.org/document/11153201)                                             | -- |
@@ -401,7 +405,7 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 ---
  
 
-### Broad-Domain KGs
+#### Broad-Domain KGs
 | Title | Venue | Year | Paper Link | GitHub Project |
 | :--- | :--- | :--- | :--- | :--- |
 | Petagraph: A large-scale unifying knowledge graph framework for integrating biomolecular and biomedical data  |  Nature | 2024 | [Paper](https://www.nature.com/articles/s41597-024-04070-w) |  [Github](https://github.com/TaylorResearchLab/Petagraph/tree/main) |
@@ -417,14 +421,14 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 ---
 
 
-## KG Structure
+### KG Structure
 
 | Title | Venue | Year | Paper Link | GitHub Project |
 | :--- | :--- | :--- | :--- | :--- |
 | Structured reflective reasoning for precise medical knowledge graph retrieval augmented generation | Health Information Science and Systems | 2025 | [Paper](https://doi.org/10.1007/s13755-025-00390-2) |  |
 
 
-### Ontology-Based Hierarchical
+#### Ontology-Based Hierarchical Structures
 | Title | Venue | Year | Paper Link | GitHub Project |
 | :--- | :--- | :--- | :--- | :--- |
 | OG-RAG: ontology-grounded retrieval-augmented generation for large language models | Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing | 2025 | [Paper](https://aclanthology.org/2025.emnlp-main.1674/) | [Github](https://github.com/microsoft/ograg2) |
@@ -434,7 +438,7 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 
 ---
 
-### Heterogeneous Multi-Modal
+#### Heterogeneous Multi-Modal Structures
 | Title | Venue | Year | Paper Link | GitHub Project |
 | :--- | :--- | :--- | :--- | :--- |
 | MKGF: A multi-modal knowledge graph based RAG framework to enhance LVLMs for Medical visual question answering | Neurocomputing | 2025 | [Paper](https://www.sciencedirect.com/science/article/pii/S092523122500671X) | [Github](https://github.com/ehnal/MKGF) |
@@ -450,7 +454,7 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 
 ---
 
-### Rule-Based Schema-Driven
+#### Rule-Based Schema-Driven Structures
 | Title | Venue | Year | Paper Link | GitHub Project |
 | :--- | :--- | :--- | :--- | :--- |
 | DR-RAG: Domain-Rule-based Retrieval-Augmented Generation for aviation digital model design | Advanced Engineering Informatics | 2025 | [Paper](https://www.sciencedirect.com/science/article/abs/pii/S1474034625005816) | -- |
@@ -461,7 +465,7 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 
 ---
 
-### Learned Embedding-Enhanced
+#### Learned Embedding-Enhanced Structures
 | Title | Venue | Year | Paper Link | GitHub Project |
 | :--- | :--- | :--- | :--- | :--- |
 | GFM-RAG: graph foundation model for retrieval augmented generation | arXiv preprint arXiv:2502.01113 | 2025 | [Paper](https://arxiv.org/abs/2502.01113) | [Github](https://rmanluo.github.io/gfm-rag/latest/) |
@@ -472,7 +476,7 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 
 
 
-## KG Dynamics
+### KG Dynamics
 
 | Title | Venue | Year | Paper Link | GitHub Project |
 | :--- | :--- | :--- | :--- | :--- |
@@ -480,7 +484,7 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 | Clinical Knowledge Graph Construction and Evaluation with Multi-LLMs via Retrieval-Augmented Generation | arXiv preprint arXiv:2601.01844 | 2026 | [Paper](https://arxiv.org/abs/2601.01844) |  |
 | MedKGent: A Large Language Model Agent Framework for Constructing Temporally Evolving Medical Knowledge Graph | arXiv preprint arXiv:2508.12393 | 2025 | [Paper](https://arxiv.org/abs/2508.12393) |  |
 
-### Static KGs
+#### Static KGs
 | Title | Venue | Year | Paper Link | GitHub Project |
 | :--- | :--- | :--- | :--- | :--- |
 | KG-Predict: A knowledge graph computational framework for drug repurposing | Journal of biomedical informatics | 2022 | [Paper](https://www.sciencedirect.com/science/article/pii/S1532046422001496) | [Codes](http://nlp.case.edu/public/data/GPKG-Predict/) |
@@ -493,7 +497,7 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 
 
 ---
-### Dynamically Updated KGs
+#### Dynamically Updated KGs
 | Title | Venue | Year | Paper Link | GitHub Project |
 | :--- | :--- | :--- | :--- | :--- |
 | Towards Using Automatically Enhanced Knowledge Graphs to Aid Temporal Relation Extraction | Proceedings of the First Workshop on Patient-Oriented | 2024 | [Paper](https://aclanthology.org/2024.cl4health-1.16/) | -- |
@@ -505,9 +509,9 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 
 ---
 
-## Retrieval Strategies for Medical Knowledge Graphs
+## Retrieval Strategies in MedKG-RAG Systems
 ---
-### Granularity
+### Retrieval Granularity
 
 | Title | Venue | Year | Paper Link | GitHub Project |
 | :--- | :--- | :--- | :--- | :--- |
@@ -549,7 +553,7 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 | Using LLMs and ontologies to extract causal relationships from medical abstracts | Procedia Computer Science | 2024 | [Paper](https://www.sciencedirect.com/science/article/pii/S1877050924030205) |  |
 ---
 
-#### Path-Based Retrieval for Relational and Causal Reasoning
+#### Path-Based Retrieval for Relational Level
 | Title | Venue | Year | Paper Link | GitHub Project |
 | :--- | :--- | :--- | :--- | :--- |
 | Transforming personal health AI: Integrating knowledge and causal graphs with large language models | Proceedings of the ISCAP Conference | 2024 |  |  |
@@ -583,9 +587,10 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 
 ---
 
-### Techniques
+### Retrieval Techniques
 
 ---
+<img width="712" height="382" alt="image" src="Figures/Retrieval.jpg" />
 
 #### Semantic Similarity on Graph Embeddings
 | Title | Venue | Year | Paper Link | GitHub Project |
@@ -675,6 +680,9 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 ---
 
 ## Generation Paradigms in MedKG-RAG
+---
+
+<img width="712" height="382" alt="image" src="Figures/Generation.jpg" />
 
 | Title | Venue | Year | Paper Link | GitHub Project |
 | :--- | :--- | :--- | :--- | :--- |
@@ -818,15 +826,15 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 | Leveraging Multi-Agent Systems and Large Language Models for Diabetes Knowledge Graphs | 2024 IEEE International Conference on Big Data (B... | 2024 | [Paper](https://doi.org/10.1109/BigData62323.2024.10825608) |  |
 | Clinical Knowledge Graph Construction and Evaluation with Multi-LLMs via Retrieval-Augmented Generation | arXiv preprint arXiv:2601.01844 | 2026 | [Paper](https://arxiv.org/abs/2601.01844) |  |
 
-
+---
 ## Taxonomy of Application Domains
 <img width="830" height="317" alt="image" src="https://github.com/user-attachments/assets/f5bae4ca-b158-458b-9722-55b37f5a22ee" />
 
 
 ---
-
-
 ## Clinical Applications of MedKG-RAG Systems
+---
+
 ### Question Answering and Information Retrieval
 #### Clinical Question Answering for Decision Support
 
@@ -913,8 +921,10 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 | GraPPI: a retrieve-divide-solve GraphRAG framework for large-scale protein-protein interaction exploration | Findings of the Association for Computational Linguistics: NAACL 2025 | 2025 | [Paper](https://doi.org/10.18653/v1/2025.findings-naacl.201) |  |
 | DrugRAG: Enhancing Pharmacy LLM Performance Through A Novel Retrieval-Augmented Generation Pipeline | arXiv preprint arXiv:2512.14896 | 2025 |  |  |
 
-
+---
 ## Open Challenges and Future Directions in MedKG-RAG
+---
+
 ### Knowledge Integration and Reasoning
 
 | Title | Venue | Year | Paper Link | GitHub Project |
@@ -945,7 +955,9 @@ Retrieval-augmented generation (RAG) has emerged as a dominant paradigm for grou
 | Privacy protection in RAG: A novel method and evaluation framework | Information Processing & Management | 2026 |  |  |
 | FUTURE-AI: international consensus guideline for trustworthy and deployable artificial intelligence in healthcare | bmj | 2025 |  |  |
 
-### Appendix
+---
+## Appendix
+---
 ### Medical Ontologies
 #### Human Phenotype Ontology (HPO).
 
@@ -1060,9 +1072,9 @@ If you find our paper and repository helpful, please cite:
 
 ```bibtex
 @article{your2025medkgrag,
-  title={MedKG-RAG: Knowledge Graph Retrieval-Augmented Generation in Medicine — A Comprehensive Survey and Taxonomy},
-  author={Your Name and Co-authors},
-  journal={Preprint},
-  year={2025}
+  title={From Triples to Treatments: A Comprehensive Survey and Taxonomy of Knowledge Graph Retrieval-Augmented Generation in Medicine},
+  author={A. Zobeiri & E. Moutabi et al.},
+  journal={Information Fusion},
+  year={2026}
 }
 ```
