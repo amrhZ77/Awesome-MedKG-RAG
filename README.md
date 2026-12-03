@@ -1,4 +1,4 @@
-# # Awesome MedKG-RAG: Knowledge Graph Retrieval-Augmented Generation in Medicine
+# Awesome MedKG-RAG: Knowledge Graph Retrieval-Augmented Generation in Medicine
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Read Our Survey](https://img.shields.io/badge/Read%20Our%20Survey-Information%20Fusion%202026-blue?logo=readthedocs)](https://doi.org/10.1016/j.inffus.2026.105017)
