@@ -1,10 +1,13 @@
-# From Triples to Treatments: A Comprehensive Survey and Taxonomy of Knowledge Graph Retrieval-Augmented Generation in Medicine [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# # Awesome MedKG-RAG: Knowledge Graph Retrieval-Augmented Generation in Medicine
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![arXiv](https://img.shields.io/badge/arXiv-YourPaperID-B31B1B.svg?style=flat)](https://arxiv.org/abs/YourPaperID)
+[![Read Our Survey](https://img.shields.io/badge/Read%20Our%20Survey-Information%20Fusion%202026-blue?logo=readthedocs)](https://doi.org/10.1016/j.inffus.2026.105017)
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-green)
-[![Read Our Survey](https://img.shields.io/badge/Read%20Our%20Survey-Paper-blue?logo=readthedocs)](PAPER_LINK_HERE)
+[![Last Commit](https://img.shields.io/github/last-commit/amrhZ77/Awesome-MedKG-RAG)](https://github.com/amrhZ77/Awesome-MedKG-RAG/commits)
 [![Star on GitHub](https://img.shields.io/github/stars/amrhZ77/Awesome-MedKG-RAG?style=social)](https://github.com/amrhZ77/Awesome-MedKG-RAG)
+
+
+This repository is a curated, actively maintained list of research papers, knowledge graphs, datasets, benchmarks, and open-source tools on **knowledge graph retrieval-augmented generation (KG-RAG) in medicine and healthcare**. It accompanies our survey paper *[From Triples to Treatments: A Comprehensive Survey and Taxonomy of Knowledge Graph Retrieval-Augmented Generation in Medicine](https://doi.org/10.1016/j.inffus.2026.105017)*, published in **Information Fusion** (2026).
 
 This repo is an actively updated list of papers, projects, datasets, and resources from our paper [From Triples to Treatments: A Comprehensive Survey and Taxonomy of Knowledge Graph Retrieval-Augmented Generation in Medicine](YOUR_PAPER_LINK_HERE) in medicine and healthcare
 
