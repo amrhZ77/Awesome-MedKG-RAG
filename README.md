@@ -9,13 +9,14 @@
 
 This repository is a curated, actively maintained list of research papers, knowledge graphs, datasets, benchmarks, and open-source tools on **knowledge graph retrieval-augmented generation (KG-RAG) in medicine and healthcare**. It accompanies our survey paper *[From Triples to Treatments: A Comprehensive Survey and Taxonomy of Knowledge Graph Retrieval-Augmented Generation in Medicine](https://doi.org/10.1016/j.inffus.2026.105017)*, published in **Information Fusion** (2026).
 
-This repo is an actively updated list of papers, projects, datasets, and resources from our paper [From Triples to Treatments: A Comprehensive Survey and Taxonomy of Knowledge Graph Retrieval-Augmented Generation in Medicine](YOUR_PAPER_LINK_HERE) in medicine and healthcare
-
 
 > [!TIP]
-> If you like our project, please give us a star ⭐ on GitHub for the latest update.
+> If you find this list useful, please give us a star ⭐ to stay up to date with new papers.
 
-> 📣 We will continuously update both the paper and this repository list. If you find any errors or any missing papers/projects, please don't hesitate to open issues or pull requests.
+> 📣 We update this list regularly. If you spot an error or a missing paper, project, or dataset, please open an [issue](https://github.com/amrhZ77/Awesome-MedKG-RAG/issues) or a [pull request](https://github.com/amrhZ77/Awesome-MedKG-RAG/pulls).
+
+## 📰 News
+- **2026.11** 🎉 Our survey has been accepted in *Information Fusion*.
 
 ## 📑 List of Contents
 - [What is This Survey About?](#what-is-this-survey-about)
